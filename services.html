@@ -9,8 +9,18 @@
 <link rel="stylesheet" href="style.css"/>
 <style>
 /* Page hero */
-.svc-hero{min-height:55vh;background:var(--ink);display:flex;align-items:flex-end;padding-top:80px;position:relative;overflow:hidden}
-.svc-hero-inner{position:relative;z-index:2;padding:4rem 0 5rem}
+.svc-hero{min-height:72vh;display:grid;grid-template-columns:1fr 1fr;position:relative;overflow:hidden;background:var(--ink)}
+.svc-hero-left{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:flex-end;padding:8rem 3rem 5rem 3rem;background:var(--navy)}
+.svc-hero-left::after{content:'';position:absolute;inset:0;background-image:url('img/blueprint_1.png');background-size:cover;background-position:right bottom;opacity:0.04;mix-blend-mode:multiply;z-index:0;pointer-events:none}
+.svc-hero-inner{position:relative;z-index:2}
+.svc-hero-right{position:relative;overflow:hidden;background:#0a1628}
+.svc-hero-right-img{width:100%;height:100%;object-fit:cover;object-position:center;opacity:.88;display:block}
+.svc-hero-right-ov{position:absolute;inset:0;background:linear-gradient(to right,var(--navy) 0%,transparent 18%),linear-gradient(to top,rgba(0,0,0,.35) 0%,transparent 50%)}
+@media(max-width:960px){
+  .svc-hero{grid-template-columns:1fr}
+  .svc-hero-right{display:none}
+  .svc-hero-left{padding:7rem 2rem 4rem}
+}
 /* Service deep cards */
 .svc-deep{padding:7rem 0;position:relative;overflow:hidden}
 .svc-deep:nth-child(odd){background:var(--navy)}
@@ -48,17 +58,29 @@
 <body>
 <!-- HERO -->
 <section class="svc-hero">
-  <div class="grid-lines"></div>
-  <div class="ph-glow"></div>
-  <div class="wrap svc-hero-inner">
-    <div class="bc reveal up">
-      <a href="index.html">Home</a>
-      <span class="bc-sep">/</span>
-      <span class="bc-cur">Services</span>
+  <div class="svc-hero-left">
+    <div class="hero-grid-bg"></div>
+    <div class="grid-lines"></div>
+    <div class="svc-hero-inner">
+      <div class="bc reveal up" style="margin-bottom:1.5rem">
+        <a href="index.html">Home</a>
+        <span class="bc-sep">/</span>
+        <span class="bc-cur">Services</span>
+      </div>
+      <span class="label reveal up">What We Do</span>
+      <h1 class="reveal up d1">Eight Core<br/><em>Services</em></h1>
+      <p style="color:var(--text-muted);max-width:480px;margin-top:.75rem;margin-bottom:2rem" class="reveal up d2">Comprehensive project management consultancy across the full project lifecycle — from feasibility to final closeout.</p>
+      <div class="reveal up d3" style="display:flex;gap:1rem;flex-wrap:wrap">
+        <a href="contact.html" class="btn btn-primary btn-lg btn-pill">Book Free Consultation
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#pm" class="btn btn-outline btn-lg btn-pill">Explore Services</a>
+      </div>
     </div>
-    <span class="label reveal up">What We Do</span>
-    <h1 class="reveal up d1">Eight Core<br/><em>Services</em></h1>
-    <p style="color:var(--text-muted);max-width:540px;margin-top:.75rem" class="reveal up d2">Comprehensive project management consultancy across the full project lifecycle — from feasibility to final closeout.</p>
+  </div>
+  <div class="svc-hero-right">
+    <img src="img/construction_framework.png" alt="NVD PMC — project management services" class="svc-hero-right-img"/>
+    <div class="svc-hero-right-ov"></div>
   </div>
 </section>
 
