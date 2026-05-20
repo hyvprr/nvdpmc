@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" height="100%" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="apgrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <!-- Background grid -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#475569" stroke-width="12" opacity="0.3"/>
+  </pattern>
+  <rect width="100%" height="100%" fill="url(#grid)" />
+  
+  <!-- Back Layer: simple block silhouettes -->
+  <path d="M0,400 L0,150 L180,150 L180,180 L350,180 L350,100 L500,100 L500,220 L650,220 L650,120 L800,120 L800,250 L1000,250 L1000,160 L1200,160 L1200,400 Z" fill="#e2e8f0" stroke="#334155" stroke-width="50" />
+  
+  <!-- Front Layer: detailed multi-storey blocks -->
+  <path d="M0,400 L0,220 L120,220 L120,400 M120,400 L120,280 L280,280 L280,400 M280,400 L280,140 L450,140 L450,400 M450,400 L450,240 M450,240 L600,240 L600,400 M600,400 L600,190 L780,190 L780,400 M780,400 L780,260 L950,260 L950,400 M950,400 L950,170 L1120,170 L1120,400 M1120,400 L1120,300 L1200,300 L1200,400 Z" fill="url(#apgrad)" stroke="#0f172a" stroke-width="70" />
+</svg>

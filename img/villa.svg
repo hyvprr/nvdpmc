@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" height="100%" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="vgrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#475569" stroke-width="12" opacity="0.3"/>
+  </pattern>
+  <rect width="100%" height="100%" fill="url(#grid)" />
+  
+  <!-- Back Layer: roof peaks -->
+  <path d="M0,400 L0,320 L100,220 L200,320 L200,400 M200,400 L200,280 L350,150 L500,280 L500,400 M500,400 L500,300 L620,180 L740,300 L740,400 M740,400 L740,250 L900,120 L1060,250 L1060,400 M1060,400 L1060,330 L1130,260 L1200,330 L1200,400 Z" fill="#e2e8f0" stroke="#334155" stroke-width="50" />
+  
+  <!-- Front Layer: modern flat and pitched villas -->
+  <path d="M0,400 L0,290 L120,290 L120,400 M120,400 L120,220 L220,130 L320,220 L320,400 M320,400 L320,270 L480,270 L480,400 M480,400 L480,190 L600,90 L720,190 L720,400 M720,400 L720,250 L900,250 L900,400 M900,400 L900,200 L1020,100 L1140,200 L1140,400 M1140,400 L1140,310 L1200,310 L1200,400 Z" fill="url(#vgrad)" stroke="#0f172a" stroke-width="70" />
+</svg>

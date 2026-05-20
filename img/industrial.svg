@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" height="100%" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="indgrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#475569" stroke-width="12" opacity="0.3"/>
+  </pattern>
+  <rect width="100%" height="100%" fill="url(#grid)" />
+  
+  <!-- Back Layer: Factory saw-tooth outline -->
+  <path d="M0,400 L0,300 L80,240 L80,300 L160,240 L160,300 L240,240 L240,300 L320,240 L320,400 M320,400 L320,200 L450,200 L450,400 M450,400 L450,260 L550,180 L550,260 L650,180 L650,260 L750,180 L750,400 M750,400 L750,220 L900,220 L900,400 M900,400 L900,280 L1000,200 L1000,280 L1100,200 L1100,280 L1200,200 L1200,400 Z" fill="#e2e8f0" stroke="#334155" stroke-width="50" />
+  
+  <!-- Front Layer: Detailed industrial warehouses with ventilation structures -->
+  <path d="M0,400 L0,320 L100,250 L100,320 L200,250 L200,320 L300,250 L300,320 L400,250 L400,400 M400,400 L400,180 L480,180 L480,400 M480,400 L480,280 L600,200 L600,280 L720,200 L720,280 L840,200 L840,400 M840,400 L840,210 L940,210 L940,400 M940,400 L940,300 L1040,220 L1040,300 L1140,220 L1140,300 L1200,250 L1200,400 Z" fill="url(#indgrad)" stroke="#0f172a" stroke-width="70" />
+</svg>
