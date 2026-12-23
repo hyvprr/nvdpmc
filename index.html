@@ -45,7 +45,7 @@ html.js .rv{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-be
 <style>
 header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);transition:box-shadow .3s,background .3s}header.scrolled{background:rgba(255,255,255,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 12px 32px -20px rgba(24,35,47,.55)}
 header .wrap{display:flex;align-items:center;gap:30px;min-height:86px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}.logo{display:block;line-height:0}.logo img{height:58px;width:auto;display:block}
-nav{display:flex;gap:30px;margin-left:auto;overflow-x:auto;min-width:0}nav a{position:relative;font-size:14px;color:var(--ink);text-decoration:none;white-space:nowrap;padding:8px 0}
+nav{display:flex;gap:30px;margin-left:auto;overflow-x:auto;min-width:0;scrollbar-width:none}nav a{position:relative;font-size:14px;color:var(--ink);text-decoration:none;white-space:nowrap;padding:8px 0}
 nav a::after{content:"";position:absolute;left:0;bottom:2px;height:2px;width:100%;background:var(--azure);transform:scaleX(0);transform-origin:left;transition:transform .3s}nav a:hover::after,nav a.on::after{transform:scaleX(1)}nav a.on{color:var(--blue)}
 header .btn{padding:13px 20px;font-size:14px}@media(max-width:960px){nav{order:3;width:100%;margin-left:0}header .btn{margin-left:auto}.logo img{height:46px}}@media(max-width:600px){header .wrap{gap:6px 12px;padding:10px 16px 4px;min-height:0}.logo img{height:40px}header .btn{padding:11px 13px;font-size:12.5px;gap:7px;white-space:nowrap}nav{gap:22px}}
 </style>
@@ -233,7 +233,7 @@ html.js .stages::before{content:"";position:absolute;top:-2px;left:0;height:2px;
     <tbody>
       <tr><td>Baseline programme</td><td>Approve</td><td>Reviews and recommends</td><td>Prepares</td></tr>
       <tr><td>Materials and samples</td><td>Approve</td><td>Reviews, tests and recommends</td><td>Proposes and supplies</td></tr>
-      <tr><td>Execution of work</td><td>&nbsp;</td><td>Supervises and inspects</td><td>Executes</td></tr>
+      <tr><td>Execution of work</td><td class="nil">&nbsp;</td><td>Supervises and inspects</td><td>Executes</td></tr>
       <tr><td>Interim and final bills</td><td>Pay</td><td>Verifies and recommends</td><td>Submits</td></tr>
       <tr><td>Variations and extra items</td><td>Decide</td><td>Scrutinises and recommends</td><td>Proposes with justification</td></tr>
       <tr><td>Extension of time</td><td>Decide</td><td>Analyses and recommends</td><td>Applies with records</td></tr>
@@ -246,7 +246,7 @@ html.js .stages::before{content:"";position:absolute;top:-2px;left:0;height:2px;
 .exp{background:var(--ink);color:#fff;overflow:hidden}.exp h2{color:#fff}.exp h2 em{color:var(--sky)}.exp .eyebrow{color:var(--sky)}.exp .lead{color:#C5D0DC}
 .exp-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}.arrows{display:flex;gap:10px}.arrows button{width:54px;height:54px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:20px;cursor:pointer;transition:background .25s,border-color .25s,transform .25s}
 .arrows button:hover{background:var(--blue);border-color:var(--blue);transform:scale(1.06)}
-.rail{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:48px;padding:6px 28px 26px;scrollbar-width:thin;scrollbar-color:#4A5D73 transparent;scroll-padding-left:28px}
+.rail{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:48px;padding:6px 28px 26px;scroll-padding-left:28px}
 .case{flex:0 0 min(560px,86vw);min-width:0;scroll-snap-align:start;background:#22303F;border-radius:10px;padding:38px;position:relative;overflow:hidden;transition:transform .35s,box-shadow .35s,background .35s}
 .case:hover{transform:translateY(-8px);background:#2A3B4E;box-shadow:0 0 0 1px rgba(118,185,240,.4),0 30px 60px -30px rgba(24,147,248,.6)}
 .case .big{position:absolute;right:26px;top:24px;font:600 44px/1 var(--sans);letter-spacing:-.03em;color:rgba(118,185,240,.45);pointer-events:none}
@@ -297,7 +297,7 @@ html.js .stages::before{content:"";position:absolute;top:-2px;left:0;height:2px;
   <h2>Senior people, <em>personally involved</em></h2>
   <p class="lead">Your engagement is directed by a director who remains personally responsible for it, on site and in the review meeting.</p>
   <div class="feature">
-    <div class="ph"><img src="img/naved.jpg" alt="Er. Naved Akram" width="520" height="520"></div>
+    <div class="ph"><img src="img/naved.jpg?v=2" alt="Er. Naved Akram" width="920" height="920" loading="lazy"></div>
     <div><h3>Er. Naved Akram</h3><div class="role">Director, Project Management</div>
       <p>More than 18 years across India, Saudi Arabia and the UAE. He began as an owner-side engineer on a 4,620 MW power station, led project controls on a programme of approximately USD 4.2 billion, and served in client-side project management consultancy on palace, hotel and residential developments in Riyadh.</p>
       <q>Having worked for the owner, the contractor and the consultant, he reads a project from all three sides of the table.</q>
@@ -406,6 +406,40 @@ footer .bot{border-top:1px solid rgba(255,255,255,.12);margin-top:44px;padding-t
 </style>
 <a class="totop" id="totop" href="#top" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 17V3M4 9l6-6 6 6"/></svg></a>
 
+<style>
+/* minimal scroll bars */
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track,::-webkit-scrollbar-corner{background:transparent}::-webkit-scrollbar-button{display:none}
+::-webkit-scrollbar-thumb{background:#A9B8C9 padding-box;border:3px solid transparent;border-radius:99px}::-webkit-scrollbar-thumb:hover{background-color:var(--blue)}
+.rail::-webkit-scrollbar-track{background:rgba(255,255,255,.08) padding-box;border:4px solid transparent;border-radius:99px;margin:0 28px}.rail::-webkit-scrollbar-thumb{background-color:var(--azure)}
+nav::-webkit-scrollbar{display:none}.rail{overflow-y:hidden}
+@supports not selector(::-webkit-scrollbar){html,textarea{scrollbar-width:thin;scrollbar-color:#A9B8C9 transparent}.rail{scrollbar-width:thin;scrollbar-color:var(--azure) transparent}}
+@media(max-width:960px){nav{padding-right:36px;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent)}}
+/* services: details open under the tapped item */
+@media(max-width:900px){.svc-ui{overflow-anchor:none}.svc-list .svc-pan{border-bottom:1px solid var(--line)}.svc-list button.on::after{transform:rotate(90deg)}}
+/* who does what: one block per activity instead of a sideways-scrolling table */
+@media(max-width:760px){
+.tblwrap{overflow:visible}.resp{min-width:0}.resp,.resp tbody,.resp tr,.resp td{display:block}.resp thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.resp tr{padding:20px 18px}.resp tr+tr{border-top:1px solid var(--line)}
+.resp td,.resp td:nth-child(3){border:0;padding:5px 0;background:none;display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;align-items:baseline}.resp tbody tr:hover td{background:none}
+.resp td:first-child{display:block;font:600 16px/1.35 var(--sans);color:var(--ink);padding:0 0 8px}.resp td.nil{display:none}
+.resp td::before{font:500 11px/1.5 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--grey)}.resp td:nth-child(2)::before{content:"You"}.resp td:nth-child(3)::before{content:"NVD";color:var(--blue)}.resp td:nth-child(4)::before{content:"Contractor"}
+}
+@media(max-width:1000px){
+/* six stages: one point per row, text beside it */
+.stages{grid-template-columns:1fr;border-top:0;margin-top:40px}
+.stages::after,html.js .stages::before{content:"";position:absolute;left:6px;top:12px;bottom:0;width:2px;height:auto}
+.stages::after{background:var(--line)}html.js .stages::before{z-index:1;transform:scaleY(0);transform-origin:top}html.js .stages.seen::before{transform:scaleY(1)}
+.stage,.stage+.stage{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;align-items:baseline;padding:0 0 34px 38px!important}.stage:last-child{padding-bottom:0!important}.stage:last-child::after{content:"";position:absolute;left:0;top:20px;bottom:-3px;width:14px;background:var(--white);z-index:1}
+.stage::before,.stage+.stage::before{left:0;top:6px;z-index:2}.stage h3{font-size:18px;margin:0}.stage p,.stage em{grid-column:1/-1}.stage p{font-size:15px;margin-top:8px}.stage em{font-size:15px;margin-top:8px}
+}
+@media(max-width:700px){
+/* comfortable reading and tapping */
+section{padding-top:76px;padding-bottom:76px}.hero{padding-top:60px;padding-bottom:0}.stats{padding:0}.mq{margin-top:56px}
+input,select,textarea{font-size:16px}form{padding:26px 22px}form .btn{width:100%;justify-content:center}
+footer a{margin:0;padding:8px 0}footer .top{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 22px}footer .top>div:first-child{grid-column:1/-1}.tile i{font-size:11px;letter-spacing:.05em}.case{min-height:0}
+}
+</style>
+
 <script>
 (function(){
   var $=function(s,r){return [].slice.call((r||document).querySelectorAll(s));};
@@ -421,8 +455,14 @@ footer .bot{border-top:1px solid rgba(255,255,255,.12);margin-top:44px;padding-t
   /* services tabs */
   var tabs=$('.svc-list button'),pans=$('.pan');
   function show(i){tabs.forEach(function(t,k){t.classList.toggle('on',k===i);t.setAttribute('aria-selected',k===i);});pans.forEach(function(p,k){p.classList.toggle('on',k===i);});}
-  tabs.forEach(function(t,i){t.addEventListener('click',function(){show(i);});t.addEventListener('mouseenter',function(){if(matchMedia('(hover:hover)').matches)show(i);});
-    t.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();show(i);}});t.tabIndex=0;});
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){show(i);});t.addEventListener('mouseenter',function(){if(!small.matches&&matchMedia('(hover:hover)').matches)show(i);});
+    t.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t.click();}});t.tabIndex=0;});
+  /* on phones and small tablets the details sit under the chosen service */
+  var ui=document.querySelector('.svc-ui'),pane=document.querySelector('.svc-pan'),small=matchMedia('(max-width:900px)');
+  function place(){var i=tabs.findIndex(function(t){return t.classList.contains('on');});if(small.matches)tabs[Math.max(0,i)].after(pane);else if(pane.parentNode!==ui)ui.appendChild(pane);}
+  var tapY=0;document.querySelector('.svc-list').addEventListener('click',function(e){var t=e.target.closest('button');if(t)tapY=t.getBoundingClientRect().top;},true);
+  tabs.forEach(function(t){t.addEventListener('click',function(){if(!small.matches)return;place();window.scrollBy({top:t.getBoundingClientRect().top-tapY,behavior:'instant'});});});
+  small.addEventListener('change',place);place();
   /* project carousel */
   var rail=document.getElementById('rail');function step(d){var c=rail.querySelector('.case');rail.scrollBy({left:d*(c.offsetWidth+24),behavior:'smooth'});}
   document.getElementById('prev').addEventListener('click',function(){step(-1);});document.getElementById('next').addEventListener('click',function(){step(1);});
@@ -430,9 +470,10 @@ footer .bot{border-top:1px solid rgba(255,255,255,.12);margin-top:44px;padding-t
   /* scroll state */
   var totop=document.getElementById('totop');totop.addEventListener('click',function(e){e.preventDefault();window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});});
   var hdr=document.querySelector('header'),prog=document.getElementById('prog'),links=$('nav a'),secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
-  function onScroll(){var y=window.scrollY||document.documentElement.scrollTop,h=document.documentElement.scrollHeight-innerHeight;
+  var last=-2;function onScroll(){var y=window.scrollY||document.documentElement.scrollTop,h=document.documentElement.scrollHeight-innerHeight;
     prog.style.transform='scaleX('+(h>0?Math.min(1,y/h):0)+')';hdr.classList.toggle('scrolled',y>30);totop.classList.toggle('show',y>600);
-    var cur=-1;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<170)cur=i;});links.forEach(function(a,i){a.classList.toggle('on',i===cur);});}
+    var cur=-1;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<170)cur=i;});links.forEach(function(a,i){a.classList.toggle('on',i===cur);});
+    if(cur!==last){last=cur;var nv=document.querySelector('nav'),a=links[cur];nv.scrollTo({left:a?nv.scrollLeft+a.getBoundingClientRect().left-nv.getBoundingClientRect().left-24:0,behavior:'smooth'});}}
   addEventListener('scroll',onScroll,{passive:true});onScroll();
 
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
