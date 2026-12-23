@@ -1,455 +1,473 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<title>NVD Project Management & Consultants — International PMC</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;0,700;1,300;1,500;1,600&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="style.css"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NVD Projects Consultants LLP | Owner's representative and PMC</title>
+<meta name="description" content="Owner's representative and project management consultancy for private residences, hospitality and mixed-use developments in India and the Gulf, from first concept to final handover.">
+<link rel="canonical" href="https://nvdpmc.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NVD Projects Consultants LLP">
+<meta property="og:title" content="NVD Projects Consultants LLP | Owner's representative and PMC">
+<meta property="og:description" content="Owner's representative and project management consultancy for private residences, hospitality and mixed-use developments in India and the Gulf, from first concept to final handover.">
+<meta property="og:url" content="https://nvdpmc.com/">
+<meta property="og:image" content="https://nvdpmc.com/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#004AAD">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/poppins-400.woff2") format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/poppins-500.woff2") format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/poppins-600.woff2") format("woff2")}
+/* Layout idea: editorial consulting site. Dark graphite hero and proof bands alternate with white reading sections; one sans family throughout, with weight and colour carrying emphasis; one azure accent. */
+:root{--blue:#004AAD;--azure:#1893F8;--sky:#76B9F0;--graphite:#22303F;--ink:#18232F;--grey:#647485;--cloud:#F2F6FB;--line:#DCE3EC;--white:#fff;
+--sans:"Poppins",Calibri,Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--white);color:var(--graphite);font:400 16px/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{margin:0;text-wrap:balance}h2{font:600 clamp(28px,3.5vw,44px)/1.18 var(--sans);letter-spacing:-.022em;color:var(--ink)}h2 em{font-style:normal;color:var(--blue)}
+h3{font:600 18px/1.35 var(--sans);color:var(--ink)}p{margin:0}a{color:var(--blue)}:focus-visible{outline:3px solid var(--azure);outline-offset:2px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}section{padding:110px 0}.eyebrow{font:500 12px/1.5 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--blue);display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.eyebrow::before{content:"";flex:none;width:44px;height:1px;background:var(--azure)}.lead{font-size:18px;color:var(--grey);max-width:60ch;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--blue);color:#fff;text-decoration:none;font:500 15px/1 var(--sans);padding:18px 28px;border-radius:4px;border:1px solid var(--blue);cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn::after{content:"→";transition:transform .25s}.btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px -12px rgba(0,74,173,.7)}.btn:hover::after{transform:translateX(6px)}
+.btn.line{background:transparent;border-color:rgba(255,255,255,.45);color:#fff}.btn.line:hover{background:rgba(255,255,255,.08);box-shadow:none}
+html.js .rv{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}html.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
+<div id="prog" aria-hidden="true" style="position:fixed;top:0;left:0;height:3px;width:100%;background:var(--azure);transform:scaleX(0);transform-origin:left;z-index:60"></div>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="silhouette-bg sil-city"></div>
-  <div class="hero-left">
-    <div class="hero-grid-bg"></div>
-    <div class="hero-tag reveal up">
-      <div class="hero-tag-line"></div>
-      <span>India · UAE · KSA</span>
-    </div>
-    <h1 class="reveal up d1">
-      Project<br/>
-      Management<br/>
-      That <em>Delivers.</em>
-    </h1>
-    <p class="hero-desc reveal up d2" style="margin-bottom:1.5rem;">
-      NVD PMC brings world-class project management consultancy to developments of every scale — from residential buildings to luxury villas and infraprojects.
-    </p>
-    <p class="reveal up d2" style="font-family:'Space Mono',monospace; font-size:0.75rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--blue); margin-bottom:3rem; font-weight:700;">
-      Precision. Control. Certainty.
-    </p>
-    <div class="hero-btns reveal up d3">
-      <a href="contact.html" class="btn btn-primary btn-lg">
-        Book Free Consultation
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-      </a>
-      <a href="projects.html" class="btn btn-outline btn-lg">View Projects</a>
-    </div>
-    <div class="hero-kpis reveal up d4">
-      <div class="hkpi">
-        <div class="hkpi-l" style="font-size:1.1rem; padding-top:0.5rem;">Planning</div>
-      </div>
-      <div class="hkpi">
-        <div class="hkpi-l" style="font-size:1.1rem; padding-top:0.5rem;">Scheduling</div>
-      </div>
-      <div class="hkpi">
-        <div class="hkpi-l" style="font-size:1.1rem; padding-top:0.5rem;">Cost Control</div>
-      </div>
-      <div class="hkpi">
-        <div class="hkpi-n" data-count="3" data-suffix="">0</div>
-        <div class="hkpi-l">Countries Active</div>
-      </div>
-    </div>
-    <div class="scroll-cue">
-      <div class="scroll-cue-line"></div>
-      <span>Scroll to explore</span>
-    </div>
-  </div>
-  <div class="hero-right">
-    <img src="img/construction_framework.png" alt="NVD PMC — International project management" class="hero-right-img" style="filter: brightness(0.95); opacity: 0.95;"/>
-    <div class="hero-right-ov"></div>
-  </div>
-</section>
+<style>
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);transition:box-shadow .3s,background .3s}header.scrolled{background:rgba(255,255,255,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 12px 32px -20px rgba(24,35,47,.55)}
+header .wrap{display:flex;align-items:center;gap:30px;min-height:86px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}.logo{display:block;line-height:0}.logo img{height:58px;width:auto;display:block}
+nav{display:flex;gap:30px;margin-left:auto;overflow-x:auto;min-width:0}nav a{position:relative;font-size:14px;color:var(--ink);text-decoration:none;white-space:nowrap;padding:8px 0}
+nav a::after{content:"";position:absolute;left:0;bottom:2px;height:2px;width:100%;background:var(--azure);transform:scaleX(0);transform-origin:left;transition:transform .3s}nav a:hover::after,nav a.on::after{transform:scaleX(1)}nav a.on{color:var(--blue)}
+header .btn{padding:13px 20px;font-size:14px}@media(max-width:960px){nav{order:3;width:100%;margin-left:0}header .btn{margin-left:auto}.logo img{height:46px}}@media(max-width:600px){header .wrap{gap:6px 12px;padding:10px 16px 4px;min-height:0}.logo img{height:40px}header .btn{padding:11px 13px;font-size:12.5px;gap:7px;white-space:nowrap}nav{gap:22px}}
+</style>
+<header><div class="wrap">
+  <a class="logo" href="#top" aria-label="NVD Projects Consultants LLP home"><img src="img/logo.svg" alt="NVD Projects Consultants LLP" width="173" height="58"></a>
+  <nav aria-label="Main"><a href="#representative">Owner's representative</a><a href="#services">Services</a><a href="#approach">Approach</a><a href="#projects">Projects</a><a href="#people">People</a><a href="#insights">Insights</a></nav>
+  <a class="btn" href="#contact">Discuss your project</a>
+</div></header>
 
-<!-- TICKER -->
-<div class="ticker" aria-hidden="true">
-  <div class="ticker-track">
-    <span class="ticker-item">NVD Project Management &amp; Consultants<span class="ticker-dot"></span></span>
-    <span class="ticker-item">Precision &amp; Control<span class="ticker-dot"></span></span>
-    <span class="ticker-item">India · UAE · Saudi Arabia<span class="ticker-dot"></span></span>
-    <span class="ticker-item">Aleisa Residency — Riyadh<span class="ticker-dot"></span></span>
-    <span class="ticker-item">Inspire Boulevard — Jeddah<span class="ticker-dot"></span></span>
-    <span class="ticker-item">G+16 Marriott Hotel<span class="ticker-dot"></span></span>
-    <span class="ticker-item">Planning · Scheduling · Cost Control<span class="ticker-dot"></span></span>
-    <span class="ticker-item">Feasibility · Value Engineering<span class="ticker-dot"></span></span>
-    <span class="ticker-item">NVD Project Management &amp; Consultants<span class="ticker-dot"></span></span>
-    <span class="ticker-item">Precision &amp; Control<span class="ticker-dot"></span></span>
-    <span class="ticker-item">India · UAE · Saudi Arabia<span class="ticker-dot"></span></span>
-    <span class="ticker-item">Aleisa Residency — Riyadh<span class="ticker-dot"></span></span>
-    <span class="ticker-item">Inspire Boulevard — Jeddah<span class="ticker-dot"></span></span>
-    <span class="ticker-item">G+16 Marriott Hotel<span class="ticker-dot"></span></span>
-    <span class="ticker-item">Planning · Scheduling · Cost Control<span class="ticker-dot"></span></span>
-    <span class="ticker-item">Feasibility · Value Engineering<span class="ticker-dot"></span></span>
+<style>
+.hero{position:relative;overflow:hidden;background:var(--ink);color:#fff;padding:96px 0 0}#lattice{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(900px 520px at 78% 30%,rgba(0,74,173,.55),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:center}
+.hero .eyebrow{color:var(--sky)}.hero h1{font:600 clamp(36px,4.7vw,64px)/1.12 var(--sans);letter-spacing:-.028em;color:#fff}
+.hero h1 em{font-style:normal;color:var(--sky);background:linear-gradient(var(--azure),var(--azure)) no-repeat 0 96%/100% 3px}html.js .hero h1 em{background-size:0 3px;animation:sweep 1.1s .8s ease forwards}@keyframes sweep{to{background-size:100% 3px}}
+.hero .lead{color:#C5D0DC;font-size:18.5px}.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px}
+.pledge{display:flex;gap:0;margin-top:44px;border-top:1px solid rgba(255,255,255,.16)}.pledge div{flex:1;padding:18px 18px 0 0;font-size:13px;color:#C5D0DC}.pledge b{display:block;font:600 16px/1.35 var(--sans);color:#fff;margin-bottom:2px}
+.dash{background:rgba(255,255,255,.97);color:var(--graphite);border-radius:10px;padding:24px;box-shadow:0 40px 80px -30px rgba(0,0,0,.7),0 0 0 1px rgba(118,185,240,.25);transition:transform .3s ease;will-change:transform}
+.dash-h{display:flex;justify-content:space-between;gap:12px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:12px}.dash-h b{font-weight:600;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase}.dash-h span{font-size:12px;color:var(--grey)}
+.live{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--azure);margin-right:8px;animation:pulse 1.8s infinite}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(24,147,248,.6)}100%{box-shadow:0 0 0 10px rgba(24,147,248,0)}}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}.tile{background:var(--cloud);border-radius:6px;padding:12px 10px}.tile i{font:500 10px/1.2 var(--sans);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);display:block}
+.tile b{font:500 22px/1.3 var(--sans);color:var(--blue);font-variant-numeric:tabular-nums;display:block}.tile u{text-decoration:none;font-size:11px}
+.dash svg{width:100%;height:auto;display:block}.dash text{font:400 10px var(--sans);fill:var(--grey)}.sample{font-size:11.5px;color:var(--grey);margin-top:10px}
+html.js .dash .draw{stroke-dasharray:1;stroke-dashoffset:1}html.js .dash.seen .draw{animation:draw 1.8s ease forwards}html.js .dash.seen .draw.d2{animation-delay:.35s}@keyframes draw{to{stroke-dashoffset:0}}
+html.js .dash .fade{opacity:0}html.js .dash.seen .fade{animation:fadein .7s 2s ease forwards}@keyframes fadein{to{opacity:1}}
+.mq{position:relative;z-index:1;margin-top:84px;border-top:1px solid rgba(255,255,255,.14);overflow:hidden;padding:20px 0}.mq .track{display:flex;width:max-content;animation:mq 40s linear infinite}.mq:hover .track{animation-play-state:paused}
+.mq .grp{display:flex;gap:44px;padding-right:44px;align-items:center}.mq span{font:400 16px/1 var(--sans);color:#C5D0DC;white-space:nowrap}.mq span::after{content:"◆";font-size:8px;color:var(--azure);margin-left:44px;vertical-align:middle;font-style:normal}@keyframes mq{to{transform:translateX(-50%)}}
+@media(max-width:960px){.hero .wrap{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.pledge{flex-direction:column}}
+</style>
+<section class="hero" id="top"><canvas id="lattice" aria-hidden="true"></canvas><div class="wrap">
+  <div>
+    <div class="eyebrow">Owner's representative · Project management consultancy</div>
+    <h1>On your project, we sit on <em>your side</em> of the table.</h1>
+    <p class="lead">NVD Projects Consultants LLP represents owners of private residences, hospitality and mixed-use developments in India and the Gulf. We protect your time, cost and quality from first concept to final handover.</p>
+    <div class="cta"><a class="btn" href="#contact">Discuss your project</a><a class="btn line" href="#representative">What we do for owners</a></div>
+    <div class="pledge"><div><b>Independent</b>of the contractor</div><div><b>Answerable</b>only to you</div><div><b>A director</b>on every engagement</div></div>
+  </div>
+  <div class="dash" aria-label="Illustrative monthly owner's dashboard">
+    <div class="dash-h"><b><span class="live"></span>Monthly owner's dashboard</b><span>Month 14 of 24</span></div>
+    <div class="tiles">
+      <div class="tile"><i>Progress</i><b>60%</b><u>planned 70%</u></div>
+      <div class="tile"><i>Schedule index</i><b>0.86</b><u>behind schedule</u></div>
+      <div class="tile"><i>Cost index</i><b>0.97</b><u>within tolerance</u></div>
+      <div class="tile"><i>Forecast finish</i><b>+3 mo</b><u>recovery required</u></div>
+    </div>
+    <svg viewBox="0 0 480 176" role="img" aria-label="S-curve: planned progress 70 percent and actual 60 percent at month 14, forecast completion month 27 against month 24 planned">
+      <g stroke="#DCE3EC" stroke-width="1"><line x1="20" y1="150" x2="468" y2="150"/><line x1="20" y1="85" x2="468" y2="85"/><line x1="20" y1="20" x2="468" y2="20"/></g>
+      <line x1="248" y1="14" x2="248" y2="150" stroke="#647485" stroke-dasharray="2 3"/>
+      <polyline class="draw" pathLength="1" fill="none" stroke="#76B9F0" stroke-width="2.5" points="20,150 85,142 150,119 216,77 248,59 313,33 411,20"/>
+      <polyline class="draw d2" pathLength="1" fill="none" stroke="#004AAD" stroke-width="2.5" points="20,150 85,143.5 150,124 216,87.6 248,72"/>
+      <polyline class="fade" fill="none" stroke="#004AAD" stroke-width="2" stroke-dasharray="5 4" points="248,72 346,40 460,20"/>
+      <circle class="fade" cx="248" cy="72" r="4" fill="#004AAD"/><circle class="fade" cx="248" cy="59" r="3.5" fill="#76B9F0"/>
+      <text x="240" y="50" text-anchor="end">Planned 70%</text><text x="256" y="84">Actual 60%</text><text x="352" y="56">Forecast</text>
+      <text x="20" y="166">Start</text><text x="232" y="166">Month 14</text><text x="396" y="166">24</text><text x="448" y="166">27</text>
+      <text x="2" y="24">100%</text><text x="6" y="89">50%</text>
+    </svg>
+    <p class="sample">Illustrative layout with sample data. Every client receives this page each month, with the decisions required from them.</p>
   </div>
 </div>
-
-<!-- INTRO / ABOUT -->
-<section class="intro-sec section">
-  <div class="silhouette-bg sil-apartment"></div>
-  <div class="grid-lines"></div>
-  <div class="wrap" style="position:relative;z-index:1">
-    <div class="intro-grid">
-      <div class="intro-img-wrap reveal left">
-        <div class="intro-img-frame">
-          <img class="intro-main-img" src="img/founder.jpg" alt="Naved Akram — Founder, NVD PMC" loading="lazy"/>
-        </div>
-        <div class="intro-badge" style="width:240px; text-align:left; padding: 1.5rem 2rem;">
-          <div class="intro-badge-n" style="font-size: 1.6rem; font-family: 'Cormorant Garamond', serif; font-weight: 600;">Naved Akram</div>
-          <div class="intro-badge-t" style="margin-top:0.2rem;">Founder of NVD PMC</div>
-        </div>
-      </div>
-      <div class="intro-text">
-        <span class="label reveal up">About NVD PMC</span>
-        <h2 class="reveal up d1">Problem Solvers.<br/><em>Solution Providers.</em></h2>
-        <div class="rule reveal up d1"></div>
-        <p class="reveal up d2">Founded by <strong>Naved Akram</strong> — a Civil Engineer with an MBA in Construction Management — NVD PMC is built on a decade of hands-on experience managing projects across India, Saudi Arabia, and Dubai.</p>
-        <p class="reveal up d3">We believe that every great accomplishment begins with a well-crafted plan, meticulous scheduling, and unwavering cost control. Project management isn't just a task for us — it is an art form, meticulously perfected over years of dedication.</p>
-        <p class="reveal up d3">We understand that every project is unique, deserving a personalised approach. Our experts craft strategies that align with your specific needs — ensuring a tailor-made roadmap to success.</p>
-        <div style="margin-top:2.5rem" class="reveal up d4">
-          <a href="about.html" class="btn btn-ghost">
-            Learn More About Us
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="mq" aria-label="Sectors"><div class="track">
+  <div class="grp"><span>Private residences</span><span>Hospitality</span><span>Mixed-use developments</span><span>Luxury residential</span><span>Power and energy</span><span>Industrial</span><span>Infrastructure</span></div>
+  <div class="grp" aria-hidden="true"><span>Private residences</span><span>Hospitality</span><span>Mixed-use developments</span><span>Luxury residential</span><span>Power and energy</span><span>Industrial</span><span>Infrastructure</span></div>
+</div></div>
 </section>
 
-<!-- SERVICES OVERVIEW -->
-<section class="services-sec section">
-  <div class="silhouette-bg sil-crane"></div>
-  <div class="grid-lines"></div>
-  <div class="wrap" style="position:relative;z-index:1">
-    <div class="services-head">
-      <span class="label label-light reveal up">What We Do</span>
-      <h2 class="reveal up d1" style="color:var(--white)">Eight Ways We<br/><em>Deliver Results</em></h2>
-    </div>
-    <div class="services-grid">
+<style>
+.stats{padding:0;background:var(--blue);color:#fff}.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stat{padding:54px 24px 46px 0;border-right:1px solid rgba(255,255,255,.2)}.stat+.stat{padding-left:28px}.stat:nth-child(4){border-right:0}
+.stat b{font:600 clamp(24px,3.3vw,44px)/1.1 var(--sans);letter-spacing:-.025em;white-space:nowrap;display:block;font-variant-numeric:tabular-nums}.stat span{font-size:13.5px;color:#DCE8F7;display:block;margin-top:12px;max-width:26ch}
+.stats p{grid-column:1/-1;font-size:12.5px;color:#DCE8F7;padding:0 0 22px}@media(max-width:800px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{border-right:0;padding:32px 12px 24px 0!important}}
+</style>
+<section class="stats" aria-label="Key figures"><div class="wrap">
+  <div class="stat"><b>18+</b><span>years of project delivery experience led by our Director</span></div>
+  <div class="stat"><b>USD 4.2 bn</b><span>largest programme under our Director's project controls leadership</span></div>
+  <div class="stat"><b>3</b><span>countries of delivery experience: India, Saudi Arabia and the UAE</span></div>
+  <div class="stat"><b>3</b><span>sides of the table worked from: owner, contractor and consultant</span></div>
+  <p>Figures describe the career experience of our people, in the roles and organisations stated under Projects.</p>
+</div></section>
 
-      <div class="svc-card spotlight reveal scale">
-        <span class="svc-num">01</span>
-        <div class="svc-ico"><svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
-        <h4>Project Management</h4>
-        <p>End-to-end PM covering scope, time, cost and quality — from concept through final closeout.</p>
-      </div>
- 
-      <div class="svc-card spotlight reveal scale d1">
-        <span class="svc-num">02</span>
-        <div class="svc-ico"><svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
-        <h4>Planning &amp; Scheduling</h4>
-        <p>Critical path analysis, milestone planning, and timeline optimisation for maximum efficiency.</p>
-      </div>
- 
-      <div class="svc-card spotlight reveal scale d2">
-        <span class="svc-num">03</span>
-        <div class="svc-ico"><svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
-        <h4>Cost Monitoring &amp; Control</h4>
-        <p>Rigorous budgeting, variance analysis, and proactive cost controls to protect every investment.</p>
-      </div>
- 
-      <div class="svc-card spotlight reveal scale d3">
-        <span class="svc-num">04</span>
-        <div class="svc-ico"><svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
-        <h4>Financial Advisory</h4>
-        <p>Strategic financial counsel to align project goals with long-term investment objectives and ROI.</p>
-      </div>
- 
-      <div class="svc-card spotlight reveal scale">
-        <span class="svc-num">05</span>
-        <div class="svc-ico"><svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
-        <h4>Project Feasibility</h4>
-        <p>Thorough technical, financial and operational feasibility studies to validate investment decisions.</p>
-      </div>
- 
-      <div class="svc-card spotlight reveal scale d1">
-        <span class="svc-num">06</span>
-        <div class="svc-ico"><svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-        <h4>Value Engineering</h4>
-        <p>Maximise project value by optimising design, materials and methods without compromising quality.</p>
-      </div>
- 
-      <div class="svc-card spotlight reveal scale d2">
-        <span class="svc-num">07</span>
-        <div class="svc-ico"><svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
-        <h4>Business Process Re-engineering</h4>
-        <p>Restructure workflows to eliminate waste and drive measurable performance improvements.</p>
-      </div>
- 
-      <div class="svc-card spotlight reveal scale d3">
-        <span class="svc-num">08</span>
-        <div class="svc-ico"><svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24"><path d="M9 19V6l12-3v13"/><circle cx="6" cy="19" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
-        <h4>Cost Analysis &amp; Estimation</h4>
-        <p>Detailed BOQ preparation, rate analysis and accurate cost estimation from concept through construction.</p>
-      </div>
+<style>
+.rep .grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:72px;align-items:start}.rep .stick{position:sticky;top:130px}
+.rep blockquote{margin:36px 0 0;font:500 20px/1.5 var(--sans);color:var(--ink);border-left:2px solid var(--azure);padding-left:24px}.rep cite{display:block;font:400 12.5px var(--sans);font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);margin-top:14px}
+.risk{display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding:26px 0;border-bottom:1px solid var(--line);transition:padding .3s,background .3s}.risk:first-child{border-top:1px solid var(--line)}.risk:hover{background:var(--cloud);padding-left:16px;padding-right:16px}
+.risk i{font:600 24px/1.1 var(--sans);font-style:normal;color:var(--blue);transition:color .3s}.risk:hover i{color:var(--azure)}.risk b{font:600 18px/1.3 var(--sans);color:var(--ink);display:block}.risk span{color:var(--grey);font-size:15px;display:block;margin-top:4px}
 
+@media(max-width:900px){.rep .grid{grid-template-columns:1fr;gap:40px}.rep .stick{position:static}}
+</style>
+<section class="rep" id="representative"><div class="wrap"><div class="grid">
+  <div class="stick">
+    <div class="eyebrow">Why owners appoint a representative</div>
+    <h2>Your architect designs. Your contractor builds. <em>Who looks after you?</em></h2>
+    <p class="lead">Every party on a project has its own commercial interest. An owner's representative has one brief only: yours.</p>
+    <blockquote>The cheapest place to solve a construction problem is on paper, before the work order is issued.<cite>Our governing principle</cite></blockquote>
+  </div>
+  <div>
+    <div class="risk"><i>01</i><div><b>Payments run ahead of progress</b><span>We measure the work jointly and verify every bill before you pay it.</span></div></div>
+    <div class="risk"><i>02</i><div><b>Delay is discovered late</b><span>We update the programme every fortnight and report slippage when it is weeks old.</span></div></div>
+    <div class="risk"><i>03</i><div><b>Variations inflate the budget</b><span>We scrutinise each variation and rate, and forecast your cost at completion monthly.</span></div></div>
+    <div class="risk"><i>04</i><div><b>Finishes fall short of the design</b><span>We control samples, mock-ups and stage inspections so defects are prevented at source.</span></div></div>
+    <div class="risk"><i>05</i><div><b>Claims are argued from letters</b><span>We keep contemporaneous records that settle time and cost claims on evidence.</span></div></div>
+    <div class="risk"><i>06</i><div><b>Your time is consumed</b><span>You receive one page each month and a short list of the decisions only you can take.</span></div></div>
+  </div>
+</div></div></section>
+
+<style>
+.svc{background:var(--cloud)}.svc-ui{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:0;margin-top:52px;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(24,35,47,.5)}
+.svc-list{display:flex;flex-direction:column}.svc-list button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:18px;padding:19px 28px;border-bottom:1px solid var(--line);font:500 16px/1.3 var(--sans);color:var(--ink);transition:background .25s,color .25s,padding .25s;width:100%}
+.svc-list button i{font:600 15px/1 var(--sans);font-style:normal;color:var(--blue);width:28px;flex:none}.svc-list button::after{content:"→";margin-left:auto;opacity:0;transform:translateX(-8px);transition:all .25s}
+.svc-list button:hover{background:var(--cloud)}.svc-list button:hover i{color:var(--azure)}.svc-list button.on{background:var(--blue);color:#fff;padding-left:36px}.svc-list button.on i{color:#FFD166}.svc-list button.on::after{opacity:1;transform:none}.svc-list button:focus-visible{outline:3px solid var(--azure);outline-offset:-3px}
+.svc-pan{background:var(--ink);color:#fff;padding:52px 48px;position:relative;min-height:440px}.pan{display:none}.pan.on{display:block;animation:panin .5s ease}@keyframes panin{from{opacity:0;transform:translateY(14px)}}
+.pan .n{font:600 68px/1 var(--sans);letter-spacing:-.03em;color:var(--azure);text-shadow:0 0 40px rgba(24,147,248,.45)}.pan h3{font:600 27px/1.25 var(--sans);letter-spacing:-.015em;color:#fff;margin:14px 0 14px}.pan p{color:#C5D0DC;font-size:16px;max-width:46ch}
+.pan ul{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px}.pan li{padding-left:26px;position:relative;font-size:15px}.pan li::before{content:"";position:absolute;left:0;top:.62em;width:14px;height:1px;background:var(--azure)}
+.models{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:26px}.model{background:#fff;border-radius:8px;padding:30px;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.model::before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:var(--azure);transform:scaleX(.18);transform-origin:left;transition:transform .5s}.model:hover{transform:translateY(-6px);box-shadow:0 26px 46px -28px rgba(24,35,47,.55)}.model:hover::before{transform:scaleX(1)}
+.mtag{font:500 11.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-top:6px}.mg{width:100%;height:auto;display:block;margin:18px 0 20px}.mg text{font:500 8.5px var(--sans);fill:var(--grey)}.mg text.k{font:600 10px var(--sans);fill:var(--ink);letter-spacing:.1em}.mg rect{transition:fill .4s}.best{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--ink)}.best b{font:500 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--azure);margin-right:6px}.model h3{font:600 20px/1.3 var(--sans)}.model p{font-size:14.5px;color:var(--grey);margin-top:10px}@media(max-width:900px){.svc-ui,.models{grid-template-columns:1fr}.svc-pan{padding:36px 28px;min-height:0}}
+</style>
+<section class="svc" id="services"><div class="wrap">
+  <div class="eyebrow">Services</div>
+  <h2>One accountable firm, from <em>concept to handover</em></h2>
+  <p class="lead">Appoint us for the complete project, or for a single stage. Select a service to see what it covers.</p>
+  <div class="svc-ui">
+    <div class="svc-list" role="tablist" aria-label="Services">
+      <button role="tab" class="on" data-t="0"><i>01</i>Owner's representative</button>
+      <button role="tab" data-t="1"><i>02</i>Project management consultancy</button>
+      <button role="tab" data-t="2"><i>03</i>Planning and project controls</button>
+      <button role="tab" data-t="3"><i>04</i>Cost management</button>
+      <button role="tab" data-t="4"><i>05</i>Feasibility, DPR and financial modelling</button>
+      <button role="tab" data-t="5"><i>06</i>Design and engineering management</button>
+      <button role="tab" data-t="6"><i>07</i>PMO set-up and governance</button>
+      <button role="tab" data-t="7"><i>08</i>Claims and delay advisory</button>
+      <button role="tab" data-t="8"><i>09</i>Independent technical review</button>
     </div>
-    <div style="text-align:center;margin-top:3.5rem" class="reveal up">
-      <a href="services.html" class="btn btn-outline btn-lg">See All Services</a>
+    <div class="svc-pan">
+      <div class="pan on"><div class="n">01</div><h3>Owner's representative</h3><p>Your own project organisation for the life of the project, present on site and in every review.</p><ul><li>Single senior point of contact</li><li>Contractor and consultant coordination</li><li>Verified progress, quality and payments</li><li>Handover, snagging and defect follow-up</li></ul></div>
+      <div class="pan"><div class="n">02</div><h3>Project management consultancy</h3><p>Six controls under one appointment: time, cost, quality, safety, contract and risk.</p><ul><li>Project execution plan and reporting formats</li><li>Site supervision and stage inspections</li><li>Contract administration</li><li>Monthly progress report and review meeting</li></ul></div>
+      <div class="pan"><div class="n">03</div><h3>Planning and project controls</h3><p>A programme that calculates your completion date, built and maintained in Oracle Primavera P6.</p><ul><li>Resource and cost-loaded baseline</li><li>Fortnightly updates and critical-path analysis</li><li>Earned-value analysis and S-curves</li><li>Recovery schedules</li></ul></div>
+      <div class="pan"><div class="n">04</div><h3>Cost management</h3><p>Your budget tracked against commitments, bills and forecast every month.</p><ul><li>Budget development and estimates</li><li>Bill verification against measured work</li><li>Variation and rate scrutiny</li><li>Cash-flow and cost-to-complete forecast</li></ul></div>
+      <div class="pan"><div class="n">05</div><h3>Feasibility, DPR and financial modelling</h3><p>Test the project before money is committed, and build an estimate that holds.</p><ul><li>Feasibility and options studies</li><li>Detailed project reports</li><li>Returns, sensitivity and funding analysis</li><li>Risk register</li></ul></div>
+      <div class="pan"><div class="n">06</div><h3>Design and engineering management</h3><p>Design developed with the budget and programme in view, by an architect inside the delivery team.</p><ul><li>Concept to working drawings</li><li>Design coordination and change control</li><li>Statutory submission drawings</li><li>Independent structural review</li></ul></div>
+      <div class="pan"><div class="n">07</div><h3>PMO set-up and governance</h3><p>For owners with several projects: one reporting framework and one portfolio view.</p><ul><li>Programme controls governance</li><li>Executive reporting frameworks</li><li>Multi-project dashboards</li></ul></div>
+      <div class="pan"><div class="n">08</div><h3>Claims and delay advisory</h3><p>Evidence-based assessment when time or money is disputed.</p><ul><li>Delay analysis</li><li>Extension-of-time assessment</li><li>FIDIC claims support</li></ul></div>
+      <div class="pan"><div class="n">09</div><h3>Independent technical review</h3><p>A second opinion on design, specification or a project already in difficulty.</p><ul><li>Design and specification review</li><li>Value engineering</li><li>Distress investigation and remedial advice</li></ul></div>
     </div>
   </div>
-</section>
-
-<!-- PROCESS -->
-<section class="process-sec section">
-  <div class="silhouette-bg sil-industrial"></div>
-  <div class="grid-lines"></div>
-  <div class="wrap" style="position:relative;z-index:1;text-align:center">
-    <span class="label label-light reveal up" style="justify-content:center; font-size:1rem;">Our Methodology</span>
-    <h2 class="reveal up d1" style="color:var(--white)">How We Deliver,<br/><em>Every Time</em></h2>
-    <div class="rule rule-c reveal up d1"></div>
-    <div class="process-track">
-      <div class="proc-step reveal scale">
-        <div class="proc-circle"><span>01</span></div>
-        <div class="proc-title">Feasibility &amp; Initiation</div>
-        <p class="proc-desc">Technical, financial and operational assessment to confirm project viability.</p>
-      </div>
-      <div class="proc-step reveal scale d1">
-        <div class="proc-circle"><span>02</span></div>
-        <div class="proc-title">Planning &amp; Scheduling</div>
-        <p class="proc-desc">Detailed plans, schedules, budgets and procurement strategies.</p>
-      </div>
-      <div class="proc-step reveal scale d2">
-        <div class="proc-circle"><span>03</span></div>
-        <div class="proc-title">Execution</div>
-        <p class="proc-desc">On-site supervision, quality control, cost tracking and reporting.</p>
-      </div>
-      <div class="proc-step reveal scale d3">
-        <div class="proc-circle"><span>04</span></div>
-        <div class="proc-title">Monitoring &amp; Control</div>
-        <p class="proc-desc">Continuous performance measurement and corrective action management.</p>
-      </div>
-      <div class="proc-step reveal scale d4">
-        <div class="proc-circle"><span>05</span></div>
-        <div class="proc-title">Closeout &amp; Handover</div>
-        <p class="proc-desc">Final inspections, documentation, lessons learned and client sign-off.</p>
-      </div>
-    </div>
+  <div class="eyebrow" style="margin-top:72px">Ways to engage</div>
+  <div class="models">
+    <div class="model"><div class="mtag">Option A · whole project</div>
+      <svg class="mg" viewBox="0 0 300 74" role="img" aria-label="All six project stages covered, from feasibility to closure"><rect x="6" y="34" width="43" height="16" rx="3" fill="#004AAD"/><rect x="55" y="34" width="43" height="16" rx="3" fill="#004AAD"/><rect x="104" y="34" width="43" height="16" rx="3" fill="#004AAD"/><rect x="153" y="34" width="43" height="16" rx="3" fill="#004AAD"/><rect x="202" y="34" width="43" height="16" rx="3" fill="#004AAD"/><rect x="251" y="34" width="43" height="16" rx="3" fill="#004AAD"/><text x="27.5" y="66" text-anchor="middle">Feasib.</text><text x="76.5" y="66" text-anchor="middle">Plan</text><text x="125.5" y="66" text-anchor="middle">Pre-con</text><text x="174.5" y="66" text-anchor="middle">Execute</text><text x="223.5" y="66" text-anchor="middle">Control</text><text x="272.5" y="66" text-anchor="middle">Close</text><text x="6" y="22" class="k">ALL 6 STAGES</text><path d="M150 18h138m-6-4l6 4-6 4" stroke="#1893F8" stroke-width="1.5" fill="none"/></svg>
+      <h3>Full representation</h3><p>We act for you from concept to the end of the defect liability period.</p><div class="best"><b>Best for</b> owners starting a new project</div></div>
+    <div class="model"><div class="mtag">Option B · one stage</div>
+      <svg class="mg" viewBox="0 0 300 74" role="img" aria-label="One selected stage out of six covered"><rect x="6" y="34" width="43" height="16" rx="3" fill="#DCE3EC"/><rect x="55" y="34" width="43" height="16" rx="3" fill="#004AAD"/><rect x="104" y="34" width="43" height="16" rx="3" fill="#DCE3EC"/><rect x="153" y="34" width="43" height="16" rx="3" fill="#DCE3EC"/><rect x="202" y="34" width="43" height="16" rx="3" fill="#DCE3EC"/><rect x="251" y="34" width="43" height="16" rx="3" fill="#DCE3EC"/><text x="27.5" y="66" text-anchor="middle">Feasib.</text><text x="76.5" y="66" text-anchor="middle">Plan</text><text x="125.5" y="66" text-anchor="middle">Pre-con</text><text x="174.5" y="66" text-anchor="middle">Execute</text><text x="223.5" y="66" text-anchor="middle">Control</text><text x="272.5" y="66" text-anchor="middle">Close</text><text x="6" y="22" class="k">ANY 1 STAGE</text><path d="M76.5 26v6m-4-3l4 4 4-4" stroke="#1893F8" stroke-width="1.5" fill="none"/></svg>
+      <h3>Single-stage appointment</h3><p>A feasibility study, a detailed project report, a Primavera baseline or an independent review.</p><div class="best"><b>Best for</b> a specific decision or a second opinion</div></div>
+    <div class="model"><div class="mtag">Option C · trial</div>
+      <svg class="mg" viewBox="0 0 300 74" role="img" aria-label="Ten weeks: six weeks to an approved baseline, then four weekly update cycles"><rect x="6.0" y="34" width="25.4" height="16" rx="3" fill="#76B9F0"/><rect x="35.4" y="34" width="25.4" height="16" rx="3" fill="#76B9F0"/><rect x="64.8" y="34" width="25.4" height="16" rx="3" fill="#76B9F0"/><rect x="94.19999999999999" y="34" width="25.4" height="16" rx="3" fill="#76B9F0"/><rect x="123.6" y="34" width="25.4" height="16" rx="3" fill="#76B9F0"/><rect x="153.0" y="34" width="25.4" height="16" rx="3" fill="#76B9F0"/><rect x="182.39999999999998" y="34" width="25.4" height="16" rx="3" fill="#004AAD"/><rect x="211.79999999999998" y="34" width="25.4" height="16" rx="3" fill="#004AAD"/><rect x="241.2" y="34" width="25.4" height="16" rx="3" fill="#004AAD"/><rect x="270.59999999999997" y="34" width="25.4" height="16" rx="3" fill="#004AAD"/><text x="18.7" y="66" text-anchor="middle">1</text><text x="48.099999999999994" y="66" text-anchor="middle">2</text><text x="77.5" y="66" text-anchor="middle">3</text><text x="106.89999999999999" y="66" text-anchor="middle">4</text><text x="136.29999999999998" y="66" text-anchor="middle">5</text><text x="165.7" y="66" text-anchor="middle">6</text><text x="195.09999999999997" y="66" text-anchor="middle">7</text><text x="224.49999999999997" y="66" text-anchor="middle">8</text><text x="253.89999999999998" y="66" text-anchor="middle">9</text><text x="283.29999999999995" y="66" text-anchor="middle">10</text><text x="6" y="22" class="k">10 WEEKS</text><text x="94" y="22">Baseline</text><text x="226" y="22" fill="#004AAD">4 weekly updates</text></svg>
+      <h3>Ten-week pilot</h3><p>On one live project: an approved baseline, four weekly update cycles, a dashboard and a findings note.</p><div class="best"><b>Best for</b> judging our work before committing</div></div>
   </div>
-</section>
+</div></section>
 
-<!-- INTERNATIONAL PROJECTS -->
-<section class="projects-sec section">
-  <div class="silhouette-bg sil-apartment"></div>
-  <div class="grid-lines"></div>
-  <div class="wrap" style="position:relative;z-index:1">
-    <div class="projects-head">
-      <div>
-        <span class="label reveal up">International Portfolio</span>
-        <h2 class="reveal up d1">Landmark Projects<br/><em>Across Three Nations</em></h2>
-      </div>
-      <div class="reveal up d2">
-        <p>From luxury residences in Riyadh to industrial developments across Maharashtra — NVD PMC has a proven track record of delivery at every scale.</p>
-        <a href="projects.html" class="btn btn-ghost" style="margin-top:1.5rem">View All Projects</a>
-      </div>
-    </div>
-    <div class="projects-grid">
-      <div class="proj-card spotlight reveal scale">
-        <div class="proj-body">
-          <div class="proj-flag">🇸🇦</div>
-          <span class="proj-status">75% Complete · Riyadh, KSA</span>
-          <h3>Aleisa Residency</h3>
-          <p>Ultra-luxury residential development in the heart of Riyadh — world-class specifications, premium finishes throughout all units, full PMC from inception.</p>
-          <div style="height: 1.5rem;"></div>
-          <div class="proj-tags">
-            <span class="proj-tag">Luxury Residential</span>
-            <span class="proj-tag">Full PMC</span>
-            <span class="proj-tag">Riyadh</span>
-          </div>
-        </div>
-      </div>
-      <div class="proj-card spotlight reveal scale d1">
-        <div class="proj-body">
-          <div class="proj-flag">🇸🇦</div>
-          <span class="proj-status">Under Development · Riyadh, KSA</span>
-          <h3>Inspire Boulevard — Marriott</h3>
-          <p>Iconic mixed-use development featuring G+16 ultra-luxury apartments and a Marriott Hotel tower — one of Riyadh's most prestigious addresses.</p>
-          <div style="height: 1.5rem;"></div>
-          <div class="proj-tags">
-            <span class="proj-tag">Mixed Use</span>
-            <span class="proj-tag">Marriott Hotels</span>
-            <span class="proj-tag">G+16</span>
-          </div>
-        </div>
-      </div>
-      <div class="proj-card spotlight reveal scale d2">
-        <div class="proj-body">
-          <div class="proj-flag">🇮🇳</div>
-          <span class="proj-status">Active · Maharashtra, India</span>
-          <h3>India Operations</h3>
-          <p>Residential, commercial and industrial PMC services across Maharashtra — from small homes to large-scale factory developments, managed end-to-end.</p>
-          <div style="height: 1.5rem;"></div>
-          <div class="proj-tags">
-            <span class="proj-tag">Residential</span>
-            <span class="proj-tag">Industrial</span>
-            <span class="proj-tag">Maharashtra</span>
-          </div>
-        </div>
-      </div>
-    </div>
+<style>
+.stages{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:56px;position:relative;border-top:2px solid var(--line)}
+html.js .stages::before{content:"";position:absolute;top:-2px;left:0;height:2px;width:100%;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform 2s cubic-bezier(.2,.7,.2,1)}html.js .stages.seen::before{transform:scaleX(1)}
+.stage{padding:30px 18px 22px 0;position:relative;cursor:default;transition:background .3s}.stage+.stage{padding-left:18px}.stage::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid var(--blue);transition:background .3s,transform .3s}.stage+.stage::before{left:18px}
+.stage.act::before,.stage:hover::before{background:var(--azure);border-color:var(--azure);transform:scale(1.3)}.stage i{font:600 22px/1.1 var(--sans);font-style:normal;color:var(--blue);transition:color .3s}.stage.act i,.stage:hover i{color:var(--azure)}
+.stage h3{font-size:16px;margin:8px 0 8px}.stage p{font-size:13.5px;color:var(--grey)}.stage em{display:block;font:500 13.5px/1.5 var(--sans);font-style:normal;color:var(--ink);margin-top:12px}
+.tblwrap{overflow-x:auto;margin-top:26px;border-radius:8px;border:1px solid var(--line)}.resp{border-collapse:collapse;width:100%;min-width:660px;font-size:14.5px}.resp th{font:500 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;text-align:left;color:#fff;background:var(--ink);padding:15px 18px}.resp th:nth-child(3){background:var(--blue)}
+.resp td{padding:14px 18px;border-top:1px solid var(--line);transition:background .2s}.resp td:nth-child(3){background:var(--cloud);font-weight:500;color:var(--blue)}.resp tbody tr:hover td{background:#E8F1FB}
+@media(max-width:1000px){.stages{grid-template-columns:repeat(2,minmax(0,1fr))}.stage{padding-left:18px!important}.stage::before{left:18px}}
+</style>
+<section id="approach"><div class="wrap">
+  <div class="eyebrow">Approach</div>
+  <h2>Six stages, <em>one set of controls</em></h2>
+  <p class="lead">At each stage you face a different question. The quality of the answer decides everything that follows.</p>
+  <div class="stages">
+    <div class="stage"><i>01</i><h3>Feasibility</h3><p>Need, site, options, block cost and key risks.</p><em>Should the project proceed, and in what form?</em></div>
+    <div class="stage"><i>02</i><h3>Planning and design</h3><p>Design, estimate, financial model and master schedule.</p><em>What will be built, at what cost, by when?</em></div>
+    <div class="stage"><i>03</i><h3>Pre-construction</h3><p>Approvals, tender documents, bid evaluation and milestones.</p><em>Who builds it, on what terms?</em></div>
+    <div class="stage"><i>04</i><h3>Execution</h3><p>Supervision, quality plans, approvals and joint measurement.</p><em>Is it built to drawing and specification?</em></div>
+    <div class="stage"><i>05</i><h3>Monitoring and control</h3><p>Fortnightly updates, earned value, bill verification.</p><em>Where will it finish, and at what cost?</em></div>
+    <div class="stage"><i>06</i><h3>Closure</h3><p>Snagging, commissioning, as-built records and final account.</p><em>Is the asset complete and documented?</em></div>
   </div>
-</section>
+  <h3 style="margin-top:72px;font:600 24px/1.3 var(--sans)">Who does what</h3>
+  <p class="lead" style="font-size:15.5px;margin-top:8px">You keep every final decision. We give you the verified information to take it.</p>
+  <div class="tblwrap"><table class="resp">
+    <thead><tr><th>Activity</th><th>You, the owner</th><th>NVD Projects Consultants</th><th>Contractor</th></tr></thead>
+    <tbody>
+      <tr><td>Baseline programme</td><td>Approve</td><td>Reviews and recommends</td><td>Prepares</td></tr>
+      <tr><td>Materials and samples</td><td>Approve</td><td>Reviews, tests and recommends</td><td>Proposes and supplies</td></tr>
+      <tr><td>Execution of work</td><td>&nbsp;</td><td>Supervises and inspects</td><td>Executes</td></tr>
+      <tr><td>Interim and final bills</td><td>Pay</td><td>Verifies and recommends</td><td>Submits</td></tr>
+      <tr><td>Variations and extra items</td><td>Decide</td><td>Scrutinises and recommends</td><td>Proposes with justification</td></tr>
+      <tr><td>Extension of time</td><td>Decide</td><td>Analyses and recommends</td><td>Applies with records</td></tr>
+      <tr><td>Completion and handover</td><td>Accept</td><td>Inspects and recommends</td><td>Offers for inspection</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
 
-<!-- WHY NVD PMC -->
-<section class="why-sec section">
-  <div class="silhouette-bg sil-villa"></div>
-  <div class="grid-lines"></div>
-  <div class="wrap" style="position:relative;z-index:1">
-    <div class="why-grid">
-      <div>
-        <span class="label reveal up">Why Choose NVD PMC</span>
-        <h2 class="reveal up d1">The Difference Is<br/><em>In the Detail</em></h2>
-        <div class="rule reveal up d1"></div>
-        <p class="reveal up d2">What we do, we are exceptionally good at — and we ensure the highest quality results for every client, earning trust that lasts beyond project completion.</p>
-        <div class="why-list">
-          <div class="why-item reveal up d2">
-            <div class="why-ico"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
-            <div><h4>International Track Record</h4><p>Proven project delivery across India, UAE and Saudi Arabia — with successful management at every scale.</p></div>
-          </div>
-          <div class="why-item reveal up d3">
-            <div class="why-ico"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
-            <div><h4>Complete Lifecycle Solutions</h4><p>From the first feasibility study to final handover and closeout — we manage every stage so nothing falls through the cracks.</p></div>
-          </div>
-          <div class="why-item reveal up d4">
-            <div class="why-ico"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
-            <div><h4>Cost Certainty</h4><p>Rigorous cost control methodology protects your budget from scope creep, market fluctuations and contractor overruns.</p></div>
-          </div>
-          <div class="why-item reveal up d5">
-            <div class="why-ico"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg></div>
-            <div><h4>Client-First Culture</h4><p>Collaboration sits at the heart of everything we do. Your success is our success — we are invested in your outcome.</p></div>
-          </div>
-        </div>
-      </div>
-      <div class="why-visual reveal right d2">
-        <div class="why-img-stack">
-          <div class="wis-main"><img src="img/completed_1.jpg" alt="PMC project" loading="lazy"/></div>
-          <div class="wis-accent"><img src="img/construction_2.jpg" alt="Construction site" loading="lazy"/></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- STATS BAND -->
-<section class="stats-band">
+<style>
+.exp{background:var(--ink);color:#fff;overflow:hidden}.exp h2{color:#fff}.exp h2 em{color:var(--sky)}.exp .eyebrow{color:var(--sky)}.exp .lead{color:#C5D0DC}
+.exp-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}.arrows{display:flex;gap:10px}.arrows button{width:54px;height:54px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:20px;cursor:pointer;transition:background .25s,border-color .25s,transform .25s}
+.arrows button:hover{background:var(--blue);border-color:var(--blue);transform:scale(1.06)}
+.rail{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:48px;padding:6px 28px 26px;scrollbar-width:thin;scrollbar-color:#4A5D73 transparent;scroll-padding-left:28px}
+.case{flex:0 0 min(560px,86vw);min-width:0;scroll-snap-align:start;background:#22303F;border-radius:10px;padding:38px;position:relative;overflow:hidden;transition:transform .35s,box-shadow .35s,background .35s}
+.case:hover{transform:translateY(-8px);background:#2A3B4E;box-shadow:0 0 0 1px rgba(118,185,240,.4),0 30px 60px -30px rgba(24,147,248,.6)}
+.case .big{position:absolute;right:26px;top:24px;font:600 44px/1 var(--sans);letter-spacing:-.03em;color:rgba(118,185,240,.45);pointer-events:none}
+.case .tag{font:500 11.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--sky)}.case h3{font:600 25px/1.25 var(--sans);letter-spacing:-.015em;color:#fff;margin:16px 0 6px}.case .tag{padding-right:80px}.case .loc{font-size:13.5px;color:#C5D0DC}
+.case dl{display:grid;grid-template-columns:100px minmax(0,1fr);gap:12px 16px;margin:26px 0 0;font-size:14.5px;border-top:1px solid rgba(255,255,255,.14);padding-top:22px}.case dt{color:var(--sky);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;padding-top:3px}.case dd{margin:0;color:#E7EDF3}
+.testi{margin:56px 0 30px;padding:48px;border-radius:10px;background:linear-gradient(135deg,rgba(0,74,173,.55),rgba(0,74,173,.15));box-shadow:0 0 0 1px rgba(118,185,240,.3);position:relative;overflow:hidden}.testi::before{content:"\201C";position:absolute;right:30px;top:-40px;font:600 260px/1 var(--sans);color:rgba(118,185,240,.14)}.testi blockquote{margin:0;font:500 clamp(20px,2.2vw,28px)/1.45 var(--sans);letter-spacing:-.01em;color:#fff;border:0;padding:0;max-width:32em;position:relative}.testi figcaption{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:36px;margin-top:34px;padding-top:26px;border-top:1px solid rgba(255,255,255,.2);align-items:start}.testi .who b{display:block;font:600 18px/1.3 var(--sans);color:#fff}.testi .who span{display:block;font-size:13.5px;color:#C5D0DC;margin-top:4px}.testi .who .ref{font-size:12px;color:var(--sky);letter-spacing:.06em}.testi ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.testi li{font-size:13px;color:#C5D0DC}.testi li b{display:block;font:600 28px/1.1 var(--sans);color:var(--sky);margin-bottom:6px}@media(max-width:800px){.testi{padding:30px}.testi figcaption,.testi ul{grid-template-columns:1fr}}.exp .disc{font-size:12.5px;color:#93A3B5;margin-top:22px;max-width:92ch}@media(max-width:700px){.case{padding:28px}.case dl{grid-template-columns:1fr}}
+</style>
+<section class="exp" id="projects">
+  <div class="wrap"><div class="exp-head">
+    <div><div class="eyebrow">Projects</div><h2>Proven on Gulf palaces, hotels and a <em>USD 4.2 billion</em> programme</h2>
+    <p class="lead">A consultancy is worth exactly what its people have done. These engagements shaped the methods we apply for private owners today.</p></div>
+    <div class="arrows"><button id="prev" type="button" aria-label="Previous project">←</button><button id="next" type="button" aria-label="Next project">→</button></div>
+  </div></div>
+  <div class="wrap" style="padding:0;max-width:1256px"><div class="rail" id="rail" tabindex="0" aria-label="Selected projects">
+    <article class="case"><div class="big">01</div><div class="tag">Private residence · client-side PMC</div><h3>Palace development</h3><div class="loc">Riyadh, Saudi Arabia</div>
+      <dl><dt>Challenge</dt><dd>Bespoke design, custom-made finishes and many specialist subcontractors, for a client expecting exact compliance with the approved design.</dd><dt>Our role</dt><dd>Change control, sample and mock-up approvals, procurement tracking, snagging and close-out, in the team representing the owner.</dd></dl></article>
+    <article class="case"><div class="big">02</div><div class="tag">Hospitality and mixed use · client-side PMC</div><h3>Inspire Boulevard</h3><div class="loc">Riyadh, Saudi Arabia</div>
+      <dl><dt>Challenge</dt><dd>A mixed-use development combining a hotel, branded residences, offices and retail, where owner and operator standards must both be met against a fixed opening date.</dd><dt>Our role</dt><dd>Coordination of design consultants, contractors and operator reviews, with schedule control.</dd></dl></article>
+    <article class="case"><div class="big">03</div><div class="tag">Private estate · owner-side PMC</div><h3>ALEISA Family Residences</h3><div class="loc">Riyadh, Saudi Arabia</div>
+      <dl><dt>Challenge</dt><dd>A private estate of bespoke family villas with pool and spa, where every finish is custom and the owner expects certainty on time and cost.</dd><dt>Our role</dt><dd>Planning and Primavera P6 baseline, execution and procurement plans, budgeting, cost and progress control, with weekly and monthly executive dashboards.</dd></dl></article>
+    <article class="case"><div class="big">04</div><div class="tag">Programme controls · Project Control Manager</div><h3>National smart-metering programme</h3><div class="loc">Saudi Arabia</div>
+      <dl><dt>Challenge</dt><dd>About five million smart meters, valued at approximately USD 4.2 billion, where delay hides in productivity rates and not on a single critical path.</dd><dt>Our role</dt><dd>Leadership of the planners, schedulers and cost controllers responsible for schedule, cost reporting and progress measurement.</dd><dt>Discipline</dt><dd>Measure output continuously, forecast from actual rates, report exceptions early.</dd></dl></article>
+  </div></div>
   <div class="wrap">
-    <div class="stats-grid">
-      <div class="stat-box reveal scale">
-        <div class="stat-n" style="font-size: 2.2rem; margin-top:0.5rem;">Planning</div>
-      </div>
-      <div class="stat-box reveal scale d1">
-        <div class="stat-n" style="font-size: 2.2rem; margin-top:0.5rem;">Scheduling</div>
-      </div>
-      <div class="stat-box reveal scale d2">
-        <div class="stat-n" style="font-size: 2.2rem; margin-top:0.5rem;">Cost Control</div>
-      </div>
-      <div class="stat-box reveal scale d3">
-        <div class="stat-n" data-count="3" data-suffix="">0</div>
-        <div class="stat-l">Countries Active</div>
-      </div>
-    </div>
+    <figure class="testi">
+      <div class="eyebrow">Client testimonial</div>
+      <blockquote>&ldquo;We are pleased with the services provided &hellip; and recommend the firm to clients seeking owner-side project management and project controls support.&rdquo;</blockquote>
+      <figcaption><div class="who"><b>Eng. Ahmad Al Najem</b><span>Chief Executive Officer, JADAH Al Khozama, Riyadh, Kingdom of Saudi Arabia</span><span class="ref">Letter of recommendation, 24 November 2026</span></div>
+        <ul><li><b>2</b>consultancy agreements, since April 2025</li><li><b>5</b>projects in the Riyadh portfolio, including Inspire Boulevard</li><li><b>P6</b>baselines, cost control, dashboards and value engineering</li></ul></figcaption>
+    </figure>
+    <p class="disc">Projects shown were delivered by the individuals named in the course of their careers, in the roles and with the organisations indicated. They are presented as evidence of personal experience and capability. Certain details are withheld where client confidentiality requires.</p>
   </div>
 </section>
 
-<!-- QUOTE -->
-<section class="quote-sec">
-  <div class="silhouette-bg sil-city"></div>
-  <div class="grid-lines"></div>
-  <div class="wrap">
-    <div class="quote-inner">
-      <span class="label label-light reveal up" style="justify-content:center">Our Philosophy</span>
-      <span class="quote-mark reveal up d1">"</span>
-      <p class="big-quote reveal up d2">We take care of the entire process from planning to handover. By combining turnkey solutions, remote monitoring, and world-class project management, we make building your luxury development stress-free, transparent, and reliable.</p>
-      <div class="quote-author reveal up d3">— Naved Akram, Founder · NVD PMC</div>
+<style>
+.feature{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:72px;align-items:center;margin-top:56px}
+.ph{position:relative;border-radius:50%;overflow:hidden;background:#fff;aspect-ratio:1/1;box-shadow:0 0 0 1px var(--line),0 0 0 10px #fff,0 0 0 11px var(--line),0 24px 48px -24px rgba(24,35,47,.45);transition:box-shadow .4s}.ph img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s;filter:saturate(.92)}
+.card:hover .ph img,.feature:hover .ph img{transform:scale(1.05);filter:saturate(1.05)}.card:hover .ph,.feature:hover .ph{box-shadow:0 0 0 1px var(--azure),0 0 0 10px #fff,0 0 0 12px var(--azure),0 30px 56px -24px rgba(0,74,173,.55)}
+.feature h3{font:600 32px/1.2 var(--sans);letter-spacing:-.02em}.role{font:500 12.5px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-top:8px}
+.feature p{color:var(--grey);margin-top:18px;max-width:58ch}.feature q{display:block;quotes:none;font:500 18px/1.5 var(--sans);color:var(--ink);margin-top:22px;border-left:2px solid var(--azure);padding-left:20px}
+.cred{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.cred span{background:var(--cloud);border-radius:4px;padding:6px 11px;font-size:12.5px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:64px}.card{text-align:center}.card .ph{width:min(230px,70%);margin:12px auto 0}.card .cred{justify-content:center}.card h3{font:600 20px/1.3 var(--sans);margin-top:30px}.card p{font-size:14.5px;color:var(--grey);margin-top:12px}
+.panel{margin-top:56px;background:var(--cloud);border-radius:10px;padding:34px}.panel h3{font:600 20px/1.3 var(--sans)}.panel p{font-size:14.5px;color:var(--grey);margin-top:8px;max-width:84ch}
+@media(max-width:900px){.feature,.cards{grid-template-columns:1fr}.feature .ph{max-width:300px;margin:12px}}
+</style>
+<section id="people"><div class="wrap">
+  <div class="eyebrow">People</div>
+  <h2>Senior people, <em>personally involved</em></h2>
+  <p class="lead">Your engagement is directed by a director who remains personally responsible for it, on site and in the review meeting.</p>
+  <div class="feature">
+    <div class="ph"><img src="img/naved.jpg" alt="Er. Naved Akram" width="520" height="520"></div>
+    <div><h3>Er. Naved Akram</h3><div class="role">Director, Project Management</div>
+      <p>More than 18 years across India, Saudi Arabia and the UAE. He began as an owner-side engineer on a 4,620 MW power station, led project controls on a programme of approximately USD 4.2 billion, and served in client-side project management consultancy on palace, hotel and residential developments in Riyadh.</p>
+      <q>Having worked for the owner, the contractor and the consultant, he reads a project from all three sides of the table.</q>
+      <div class="cred"><span>BE Civil, Government College of Engineering, Amravati</span><span>PGP Construction Management, NICMAR Pune</span><span>Chartered Engineer</span><span>Oracle Primavera P6</span></div></div>
+  </div>
+  <div class="cards">
+    <div class="card"><div class="ph"><img src="img/ashwin.jpg" alt="Er. Ashwin P. Pawar" width="520" height="520" loading="lazy"></div><h3>Er. Ashwin P. Pawar</h3><div class="role">Head, Execution</div>
+      <p>More than 18 years in construction. Formerly with RITES Ltd., then founder of a contracting and real-estate business. He checks every schedule and estimate against what can actually be built.</p>
+      <div class="cred"><span>BE Civil</span><span>ME Transportation Engineering</span><span>Chartered Engineer</span></div></div>
+    <div class="card"><div class="ph"><img src="img/huzefa.jpg" alt="Ar. Huzefa Sayyed" width="383" height="383" loading="lazy"></div><h3>Ar. Huzefa Sayyed</h3><div class="role">Architect, Architecture and Design</div>
+      <p>A single point of design responsibility inside the project team, from concept and 3D models to working drawings and site coordination. Recognised with three design awards.</p>
+      <div class="cred"><span>B.Arch, University of Mumbai</span><span>Council of Architecture registered</span><span>Revit and BIM</span></div></div>
+    <div class="card"><div class="ph"><img src="img/shrikant.jpg" alt="Dr. Shrikant M. Harle" width="520" height="520" loading="lazy"></div><h3>Dr. Shrikant M. Harle</h3><div class="role">Advisory Consultant, Structures and Materials</div>
+      <p>Independent structural and materials review: proof-checking, specification scrutiny, value engineering and distress investigation. Named inventor on seven Indian patent applications, four of them granted.</p>
+      <div class="cred"><span>PhD Civil Engineering</span><span>M.Tech Structures, NIT Rourkela</span></div></div>
+  </div>
+  <div class="panel"><h3>Advisory Panel</h3><p>Senior international practitioners in programme controls, delay analysis and claims are engaged on an assignment-specific basis where technical complexity or contractual exposure warrants it. You get the depth when the project needs it, without carrying its cost when it does not.</p></div>
+</div></section>
+
+<style>
+.gov{background:var(--cloud)}.gov-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:48px;border-top:1px solid var(--line)}.gov-grid>div{padding:32px 26px 32px 0;border-right:1px solid var(--line);transition:background .3s}.gov-grid>div+div{padding-left:26px}.gov-grid>div:last-child{border-right:0}
+.gov-grid>div:hover{background:#fff}.gov-grid i{font:600 22px/1.1 var(--sans);font-style:normal;color:var(--blue)}.gov-grid h3{font:600 19px/1.3 var(--sans);margin-top:10px}.gov-grid p{font-size:14.5px;color:var(--grey);margin-top:8px}
+@media(max-width:900px){.gov-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gov-grid>div{padding-left:20px!important;border-bottom:1px solid var(--line)}}@media(max-width:520px){.gov-grid{grid-template-columns:1fr}}
+</style>
+<section class="gov" aria-labelledby="govh"><div class="wrap">
+  <div class="eyebrow">How we conduct ourselves</div>
+  <h2 id="govh">The standards you can <em>hold us to</em></h2>
+  <div class="gov-grid">
+    <div><i>01</i><h3>Independence</h3><p>We verify progress, quality and bills with no commercial interest in the contractor's claims.</p></div>
+    <div><i>02</i><h3>Confidentiality</h3><p>Private clients expect discretion. Project details are shared only with your written consent.</p></div>
+    <div><i>03</i><h3>Quality</h3><p>Every report passes three levels of review before it reaches you: the preparing team, the directors and an independent reviewer.</p></div>
+    <div><i>04</i><h3>Traceability</h3><p>Every figure we report can be traced to a measurement, a drawing or a dated site record.</p></div>
+  </div>
+</div></section>
+
+<style>
+.ins-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:48px}.ins{border-top:1px solid var(--ink);padding-top:22px;transition:transform .3s}.ins:hover{transform:translateY(-5px)}
+.ins i{font:500 11.5px var(--sans);font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:var(--grey)}.ins h3{font:600 20px/1.4 var(--sans);margin:12px 0;transition:color .3s}.ins:hover h3{color:var(--blue)}.ins p{font-size:14.5px;color:var(--grey)}
+.ins u{display:inline-block;text-decoration:none;font:500 13px var(--sans);color:var(--blue);margin-top:16px}@media(max-width:800px){.ins-grid{grid-template-columns:1fr}}
+</style>
+<section id="insights"><div class="wrap">
+  <div class="eyebrow">Insights</div>
+  <h2>What owners should know <em>before they build</em></h2>
+  <div class="ins-grid">
+    <div class="ins"><i>Project controls</i><h3>How to read an S-curve, and what your contractor's report leaves out</h3><p>The one chart that shows where your project will finish if nothing changes.</p><u>Article coming soon</u></div>
+    <div class="ins"><i>Cost</i><h3>Why the decisions that cost least decide the most</h3><p>Influence over final cost is greatest before design is frozen. Spending follows the opposite curve.</p><u>Article coming soon</u></div>
+    <div class="ins"><i>Contracts</i><h3>Extension-of-time claims: demonstration, not argument</h3><p>How a maintained programme and a hindrance log turn a dispute into a calculation.</p><u>Article coming soon</u></div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--blue);color:#fff;position:relative;overflow:hidden}.contact h2{color:#fff}.contact h2 em{color:var(--sky)}.contact .eyebrow{color:#fff}.contact .eyebrow::before{background:var(--sky)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;position:relative}.contact .lead{color:#DCE8F7}
+.cdet{margin-top:34px;display:grid;gap:20px;font-size:15.5px}.cdet>div>b{display:block;font:500 11.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--sky);margin-bottom:3px}.cdet a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.5)}.cdet .big{font:500 21px/1.4 var(--sans)}
+form{background:#fff;color:var(--graphite);border-radius:10px;padding:36px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}form .full{grid-column:1/-1}
+label{font:500 13px var(--sans);display:block;margin-bottom:6px}input,select,textarea{width:100%;font:400 15px var(--sans);color:var(--graphite);border:1px solid #B9C4D1;border-radius:4px;padding:13px;background:#fff;transition:border-color .2s,box-shadow .2s}textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--azure);box-shadow:0 0 0 4px rgba(24,147,248,.18);outline:0}form small{color:var(--grey);font-size:12.5px}#formMsg{font-size:14px;color:var(--blue);font-weight:500}
+@media(max-width:900px){.contact .wrap{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+</style>
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <div class="eyebrow">Contact</div>
+    <h2>Discuss your project <em>in confidence</em></h2>
+    <p class="lead">Tell us what you are planning, or what concerns you on a project already under way. A director will reply within one working day.</p>
+    <div class="cdet">
+      <div><b>Email</b><a class="big" href="mailto:naved@nvdpmc.com">naved@nvdpmc.com</a></div>
+      <div><b>Telephone</b><span class="big">+91 97302 66903</span></div>
+      <div><b>Head office</b>186, AMC 50/91, Frezarpura, Amravati, Maharashtra, India</div>
     </div>
   </div>
-</section>
+  <form id="enquiry" name="enquiry" action="/" method="post" data-netlify="true" netlify-honeypot="website" novalidate>
+    <input type="hidden" name="form-name" value="enquiry">
+    <div style="position:absolute;left:-9999px" aria-hidden="true"><label for="f-web">Leave this empty</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+    <div><label for="f-name">Full name</label><input id="f-name" name="name" autocomplete="name" required></div>
+    <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+    <div><label for="f-phone">Telephone (optional)</label><input id="f-phone" name="phone" autocomplete="tel"></div>
+    <div><label for="f-loc">Project location</label><input id="f-loc" name="location"></div>
+    <div><label for="f-type">Project type</label><select id="f-type" name="type"><option>Private residence</option><option>Hospitality</option><option>Mixed-use or commercial</option><option>Residential development</option><option>Industrial or infrastructure</option><option>Other</option></select></div>
+    <div><label for="f-stage">Current stage</label><select id="f-stage" name="stage"><option>Concept or feasibility</option><option>Design</option><option>Tender</option><option>Under construction</option><option>In dispute or delayed</option></select></div>
+    <div class="full"><label for="f-msg">How can we help?</label><textarea id="f-msg" name="message"></textarea></div>
+    <div class="full" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><button class="btn" type="submit">Send enquiry</button><small>Your details are used only to respond to this enquiry.</small></div>
+    <div class="full" id="formMsg" role="status" aria-live="polite"></div>
+  </form>
+</div></section>
 
-<!-- WORLD MAP -->
-<section class="map-sec">
-  <div class="silhouette-bg sil-industrial"></div>
-  <div class="wrap">
-    <span class="label reveal up" style="justify-content:center">Global Presence</span>
-    <h2 class="reveal up d1" style="text-align:center">Operating Across<br/><em>Three Nations</em></h2>
-    
-    <div class="map-container reveal scale d2">
-      <!-- Responsive SVG Map -->
-      <img src="img/cropped_map.svg" alt="NVD PMC Global Map" class="map-svg-bg"/>
-      
-      <!-- Saudi Arabia Pin -->
-      <div class="map-pin" style="left: 29.39%; top: 44.06%;">
-        <div class="pin-pulse"></div>
-        <div class="pin-dot"></div>
-        <div class="pin-tooltip tooltip-left">
-          <div class="tooltip-header">
-            <span class="tooltip-flag">🇸🇦</span>
-            <h3>Saudi Arabia</h3>
-          </div>
-          <div class="tooltip-loc">Riyadh &amp; Jeddah</div>
-          <div class="tooltip-divider"></div>
-          <p class="tooltip-desc">Directing project controls, planning, and value engineering for luxury high-rise residential developments and mixed-use hospitality projects.</p>
-        </div>
-      </div>
-      
-      <!-- UAE Pin -->
-      <div class="map-pin" style="left: 39.98%; top: 43.98%;">
-        <div class="pin-pulse"></div>
-        <div class="pin-dot"></div>
-        <div class="pin-tooltip tooltip-right">
-          <div class="tooltip-header">
-            <span class="tooltip-flag">🇦🇪</span>
-            <h3>United Arab Emirates</h3>
-          </div>
-          <div class="tooltip-loc">Dubai &amp; Abu Dhabi</div>
-          <div class="tooltip-divider"></div>
-          <p class="tooltip-desc">Providing detailed scheduling, risk analysis, and consulting for large-scale infrastructure and residential tower projects.</p>
-        </div>
-      </div>
-      
-      <!-- India Pin -->
-      <div class="map-pin" style="left: 74.41%; top: 49.50%;">
-        <div class="pin-pulse"></div>
-        <div class="pin-dot"></div>
-        <div class="pin-tooltip">
-          <div class="tooltip-header">
-            <span class="tooltip-flag">🇮🇳</span>
-            <h3>India Operations</h3>
-          </div>
-          <div class="tooltip-loc">Maharashtra &amp; Goa</div>
-          <div class="tooltip-divider"></div>
-          <p class="tooltip-desc">Providing planning, scheduling, cost control, and full PMC services for residential, commercial, and industrial projects.</p>
-        </div>
-      </div>
-    </div>
+<style>
+footer{background:#111A24;color:#93A3B5;font-size:13.5px;padding:64px 0 36px}footer .top{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(2,minmax(0,1fr));gap:40px}footer .flogo img{height:64px;width:auto;display:block}
+footer strong{color:#fff;font:500 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:14px}footer a{color:#C5D0DC;text-decoration:none;display:block;margin:6px 0}footer a:hover{color:#fff}
+footer .bot{border-top:1px solid rgba(255,255,255,.12);margin-top:44px;padding-top:22px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12.5px}@media(max-width:800px){footer .top{grid-template-columns:1fr 1fr}}
+</style>
+<footer><div class="wrap">
+  <div class="top">
+    <div><div class="flogo"><img src="img/logo-reverse.svg" alt="NVD Projects Consultants LLP" width="191" height="64"></div><p style="margin-top:18px;max-width:34ch">Owner's representative and project management consultancy, from concept to handover.</p></div>
+    <div><strong>Firm</strong><a href="#representative">Owner's representative</a><a href="#services">Services</a><a href="#approach">Approach</a><a href="#projects">Projects</a><a href="#people">People</a></div>
+    <div><strong>Contact</strong><a href="mailto:naved@nvdpmc.com">naved@nvdpmc.com</a><a href="tel:+919730266903">+91 97302 66903</a><span>Amravati, Maharashtra, India</span></div>
+    <!-- LEGAL: remove these comment marks when the pages and numbers are ready
+    <div><strong>Legal</strong><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><span>LLPIN: </span><br><span>GSTIN: </span></div>
+    -->
   </div>
-</section>
+  <div class="bot"><span>© 2026 NVD Projects Consultants LLP. All rights reserved.</span></div>
+</div></footer>
 
-<!-- CTA -->
-<section class="cta-section">
-  <div class="silhouette-bg sil-city"></div>
-  <div class="cta-glow"></div>
-  <div class="wrap">
-    <div class="cta-inner">
-      <span class="label label-light reveal up" style="justify-content:center">Start a Project</span>
-      <h2 class="reveal up d1" style="color:var(--white)">Have a Project<br/><em>That Needs Managing?</em></h2>
-      <p class="reveal up d2">Whether it's a residential building, a luxury villa, or a major infraproject — get in touch for a free consultation. India or International.</p>
-      <div class="cta-btns reveal up d3">
-        <a href="contact.html" class="btn btn-primary btn-lg btn-pill">Book Free Consultation
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-        <a href="tel:+919730266903" class="btn btn-outline btn-lg btn-pill">+91 97302 66903</a>
-        <a href="https://wa.me/919730266903" target="_blank" rel="noopener" class="btn btn-lg btn-pill" style="background:#25D366; color:white; border-color:#25D366; display:inline-flex; align-items:center; gap:0.5rem;">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="margin:0;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
-          Chat on WhatsApp
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
+<style>
+.totop{position:fixed;right:max(24px,env(safe-area-inset-right));bottom:max(24px,env(safe-area-inset-bottom));z-index:55;width:52px;height:52px;border-radius:50%;background:var(--blue);color:#fff;border:1.5px solid #fff;display:grid;place-items:center;box-shadow:0 12px 28px -10px rgba(24,35,47,.6);opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .3s,transform .3s,visibility .3s,background .25s}
+.totop.show{opacity:1;visibility:visible;transform:none}.totop:hover{background:var(--azure);transform:translateY(-3px)}.totop svg{width:20px;height:20px}@media(max-width:700px){.totop{width:46px;height:46px;right:16px;bottom:16px}}
+</style>
+<a class="totop" id="totop" href="#top" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 17V3M4 9l6-6 6 6"/></svg></a>
 
-<script src="site.js"></script>
-<script>initPage('home');</script>
+<script>
+(function(){
+  var $=function(s,r){return [].slice.call((r||document).querySelectorAll(s));};
+    document.getElementById('enquiry').addEventListener('submit',function(e){
+    e.preventDefault();var n=document.getElementById('f-name'),m=document.getElementById('f-email'),out=document.getElementById('formMsg');
+    if(!n.value.trim()||!m.value.trim()||!m.checkValidity()){out.textContent='Please enter your name and a valid email address.';return;}
+    var f=e.target,btn=f.querySelector('button[type=submit]'),fail='We could not send your enquiry. Please email naved@nvdpmc.com or call +91 97302 66903.';
+    btn.disabled=true;out.textContent='Sending your enquiry…';
+    fetch('/',{method:'POST',body:new URLSearchParams(new FormData(f)).toString(),headers:{'Content-Type':'application/x-www-form-urlencoded'}}).then(function(r){
+      if(r.ok){f.reset();out.textContent='Thank you. Your enquiry has been sent and a director will reply to you.';}else out.textContent=fail;
+    }).catch(function(){out.textContent=fail;}).then(function(){btn.disabled=false;});
+  });
+  /* services tabs */
+  var tabs=$('.svc-list button'),pans=$('.pan');
+  function show(i){tabs.forEach(function(t,k){t.classList.toggle('on',k===i);t.setAttribute('aria-selected',k===i);});pans.forEach(function(p,k){p.classList.toggle('on',k===i);});}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){show(i);});t.addEventListener('mouseenter',function(){if(matchMedia('(hover:hover)').matches)show(i);});
+    t.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();show(i);}});t.tabIndex=0;});
+  /* project carousel */
+  var rail=document.getElementById('rail');function step(d){var c=rail.querySelector('.case');rail.scrollBy({left:d*(c.offsetWidth+24),behavior:'smooth'});}
+  document.getElementById('prev').addEventListener('click',function(){step(-1);});document.getElementById('next').addEventListener('click',function(){step(1);});
+  rail.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();step(1);}if(e.key==='ArrowLeft'){e.preventDefault();step(-1);}});
+  /* scroll state */
+  var totop=document.getElementById('totop');totop.addEventListener('click',function(e){e.preventDefault();window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});});
+  var hdr=document.querySelector('header'),prog=document.getElementById('prog'),links=$('nav a'),secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function onScroll(){var y=window.scrollY||document.documentElement.scrollTop,h=document.documentElement.scrollHeight-innerHeight;
+    prog.style.transform='scaleX('+(h>0?Math.min(1,y/h):0)+')';hdr.classList.toggle('scrolled',y>30);totop.classList.toggle('show',y>600);
+    var cur=-1;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<170)cur=i;});links.forEach(function(a,i){a.classList.toggle('on',i===cur);});}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(reduce||!('IntersectionObserver' in window))return;
+  document.documentElement.classList.add('js');
+  function count(el){var t=el.textContent,m=t.match(/\d+(\.\d+)?/);if(!m)return;
+    var to=parseFloat(m[0]),dec=m[1]?m[1].length-1:0,pre=t.slice(0,m.index),suf=t.slice(m.index+m[0].length),t0=null;
+    function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1500),e=1-Math.pow(1-p,3);el.textContent=pre+(to*e).toFixed(dec)+suf;if(p<1)requestAnimationFrame(f);else el.textContent=t;}requestAnimationFrame(f);}
+  var seenIO=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;seenIO.unobserve(x.target);
+    if(x.target.matches('.stat b,.tile b,.fact b'))count(x.target);else x.target.classList.add('seen');});},{threshold:.35});
+  $('.stat b,.tile b,.fact b,.dash,.stages').forEach(function(el){seenIO.observe(el);});
+  var rvIO=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;var el=x.target;rvIO.unobserve(el);el.classList.add('in');
+    setTimeout(function(){el.classList.remove('rv','in');el.style.transitionDelay='';},1400+(parseFloat(el.style.transitionDelay)||0)*1000);});},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+  $('.eyebrow,h1,h2,.lead,.hero .cta,.pledge,.dash,.stat,blockquote,.fact,.risk,.svc-ui,.model,.stage,.tblwrap,.case,.feature,.card,.panel,.gov-grid>div,.ins,.cdet>div,form').forEach(function(el){
+    var sib=el.parentNode?[].indexOf.call(el.parentNode.children,el):0;el.classList.add('rv');el.style.transitionDelay=Math.min(sib,7)*0.08+'s';rvIO.observe(el);});
+  /* stages auto-highlight */
+  var st=$('.stage'),si=0;setInterval(function(){st.forEach(function(s,i){s.classList.toggle('act',i===si);});si=(si+1)%st.length;},1800);
+  /* dashboard tilt */
+  var dash=document.querySelector('.dash');
+  dash.addEventListener('mousemove',function(e){var r=dash.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;dash.style.transform='perspective(900px) rotateY('+(x*8)+'deg) rotateX('+(-y*8)+'deg) translateY(-6px)';});
+  dash.addEventListener('mouseleave',function(){dash.style.transform='';});
+  /* hero lattice */
+  var cv=document.getElementById('lattice'),cx=cv.getContext('2d'),W,H,S=60,T=Math.tan(Math.PI/6),pulses=[],dpr=Math.min(2,window.devicePixelRatio||1);
+  function size(){var r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);}
+  function mk(){var dir=Math.random()<.5?1:-1,n=Math.ceil(H/(S*T)),k=Math.floor(Math.random()*(W/S+n+4))-n;return{dir:dir,k:dir>0?k:k+n,x:dir>0?-40:W+40,v:(.6+Math.random()*1.1)*dir,a:.45+Math.random()*.55};}
+  function yAt(p,x){return p.dir>0?(x-p.k*S)*T:-(x-p.k*S)*T;}
+  size();addEventListener('resize',size);for(var i=0;i<22;i++){var q=mk();q.x=Math.random()*W;pulses.push(q);}
+  var on=false;new IntersectionObserver(function(es){var was=on;on=es[0].isIntersecting;if(on&&!was)requestAnimationFrame(frame);}).observe(cv);
+  function frame(){if(!on)return;cx.clearRect(0,0,W,H);cx.lineWidth=1;cx.strokeStyle='rgba(118,185,240,.13)';cx.beginPath();var n=Math.ceil(H/(S*T)),k;
+    for(k=-n;k<W/S+1;k++){cx.moveTo(k*S,0);cx.lineTo(k*S+H/T,H);}for(k=0;k<W/S+n+1;k++){cx.moveTo(k*S,0);cx.lineTo(k*S-H/T,H);}for(k=0;k<W/(S/2)+1;k++){cx.moveTo(k*S/2,0);cx.lineTo(k*S/2,H);}cx.stroke();
+    pulses.forEach(function(p,i){p.x+=p.v;var y=yAt(p,p.x);if(p.x<-60||p.x>W+60||y>H+60||y<-60){pulses[i]=mk();return;}
+      var tx=p.x-p.v*60,ty=yAt(p,tx),g=cx.createLinearGradient(tx,ty,p.x,y);g.addColorStop(0,'rgba(24,147,248,0)');g.addColorStop(1,'rgba(118,185,240,'+p.a+')');
+      cx.strokeStyle=g;cx.lineWidth=2;cx.beginPath();cx.moveTo(tx,ty);cx.lineTo(p.x,y);cx.stroke();cx.fillStyle='rgba(255,255,255,'+p.a+')';cx.beginPath();cx.arc(p.x,y,2.4,0,6.3);cx.fill();});
+    requestAnimationFrame(frame);}
+})();
+</script>
 </body>
 </html>
