@@ -1,174 +1,64 @@
-/* NVD PMC — site.js */
-
-const PMC = {
-  phone: '+91 97302 66903',
-  tel: 'tel:+919730266903',
-  email: 'mailto:freelance.nvd@gmail.com',
-  whatsapp: 'https://wa.me/919730266903',
-  linkedin: 'https://www.linkedin.com/in/navedakram/',
-  youtube: 'https://www.youtube.com/@NVDGROUP',
-  nvdGroup: 'index.html', // link back to NVD Group main site
-};
-
-// ── SOCIAL ICON PATHS ──────────────────────────────────────────────────────
-const SI = {
-  wa: '<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>',
-  li: '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>',
-  yt: '<path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/>',
-  mail: '<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>',
-};
-
-function soc(href, lbl, path) {
-  return `<a href="${href}" target="_blank" rel="noopener" class="f-soc" aria-label="${lbl}"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">${path}</svg></a>`;
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s);},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s));},D=document.documentElement;
+var still=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches,IO='IntersectionObserver' in window;
+/* header, progress, back to top */
+var hd=$('.hd'),prog=$('#prog'),up=$('.up'),mb=$('.mb');
+mb.addEventListener('click',function(){var o=hd.classList.toggle('open');mb.setAttribute('aria-expanded',o);});
+$$('.nav a').forEach(function(a){a.addEventListener('click',function(){hd.classList.remove('open');mb.setAttribute('aria-expanded',false);});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&hd.classList.contains('open')){hd.classList.remove('open');mb.setAttribute('aria-expanded',false);mb.focus();}});
+up.addEventListener('click',function(e){e.preventDefault();window.scrollTo({top:0,behavior:still?'auto':'smooth'});});
+var links=$$('.nav a[data-s]'),secs=links.map(function(a){return $('#'+a.dataset.s);});
+function scr(){var y=window.pageYOffset,h=D.scrollHeight-innerHeight,cur=-1;prog.style.transform='scaleX('+(h>0?Math.min(1,y/h):0)+')';hd.classList.toggle('on',y>10);up.classList.toggle('on',y>700);secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<200)cur=i;});links.forEach(function(a,i){a.classList.toggle('on',i===cur);});story();}
+/* building: hero and story */
+var hero=$('#bh'),hb,story=function(){};
+function range(r){r.style.setProperty('--v',(100*(r.value-r.min)/(r.max-r.min))+'%');}
+if(hero&&window.NVDBuilding){
+  var names=['Feasibility','Planning and design','Pre-construction','Execution','Monitoring and control','Closure'],nm=$('#bn'),seg=$$('#bs i'),RUN=15000,HOLD=2600,FADE=500,clock=700,last=0,vis=true,play=!still,shown=-1;hb=new NVDBuilding(hero);
+  /* continuous loop: feasibility to handover, a pause on the finished building, then from the start again */
+  var paint=function(t){var T=RUN+HOLD+FADE,k=clock%T,p=still?6:Math.min(6,6*k/RUN),n=Math.min(5,Math.floor(p));if(n!==shown){shown=n;nm.textContent=(n+1)+'. '+names[n];}seg.forEach(function(s,i){s.style.transform='scaleX('+Math.max(0,Math.min(1,p-i))+')';});hero.style.opacity=k>RUN+HOLD?1-(k-RUN-HOLD)/FADE:Math.min(1,k/FADE+(still?1:0));hb.draw(p,t);};
+  var loop=function(t){if(!vis)return;if(t-last>30){var dt=Math.min(60,t-last);last=t;if(play){clock+=dt;paint(t);}}requestAnimationFrame(loop);};
+  paint(0);if(!still){$('[data-pause=hero]').addEventListener('click',function(){play=!play;this.classList.toggle('off',!play);this.setAttribute('aria-label',play?'Pause animation':'Play animation');});
+    if(IO)new IntersectionObserver(function(e){var w=vis;vis=e[0].isIntersecting;if(vis&&!w)requestAnimationFrame(loop);}).observe(hero);requestAnimationFrame(loop);}
 }
-
-// ── NAV ─────────────────────────────────────────────────────────────────────
-function buildNav(active) {
-  const pages = [
-    ['index.html', 'Home', 'home'],
-    ['services.html', 'Services', 'services'],
-    ['projects.html', 'Projects', 'projects'],
-    ['about.html', 'About', 'about'],
-    ['contact.html', 'Contact', 'contact'],
-  ];
-  const links = pages.map(([h, l, id]) =>
-    `<li><a href="${h}"${id === active ? ' class="active"' : ''}>${l}</a></li>`
-  ).join('');
-  return `
-<nav class="nav" id="pmcNav">
-  <div class="nav-bar">
-    <a href="index.html" class="nav-logo">
-      <img src="img/nvd_pmc_logo_r1.png" alt="NVD PMC Logo" class="nav-logo-img" style="height: 48px; width: auto; max-height: 100%; object-fit: contain;"/>
-    </a>
-    <ul class="nav-links">${links}</ul>
-    <div class="nav-right">
-      <a href="${PMC.nvdGroup}" class="nav-group-link" target="_blank" rel="noopener">NVD Group ↗</a>
-      <div class="nav-sep"></div>
-      <a href="contact.html" class="nav-cta">Book Free Consultation</a>
-    </div>
-    <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
-  </div>
-</nav>
-<div class="mobile-nav" id="mobileNav">
-  ${pages.map(([h, l]) => `<a href="${h}">${l}</a>`).join('')}
-  <a href="contact.html" class="mobile-cta">Book Free Consultation</a>
-</div>`;
+var sc=$('#bx');
+if(sc&&window.NVDBuilding){
+  var steps=$$('.step'),sb=new NVDBuilding(sc),cur=0,tgt=0,run=false,on=false;
+  story=function(){var m=innerWidth<=900?innerHeight*.74:innerHeight*.55,v=0;steps.forEach(function(s,i){var r=s.getBoundingClientRect(),k=(m-r.top)/r.height;if(k>0)v=i+Math.min(1,k*1.25);s.classList.toggle('on',r.top<m&&r.bottom>=m||(i===0&&r.top>=m)||(i===5&&r.bottom<m));});tgt=v;if(still){sb.draw(Math.max(1,Math.ceil(v)),0);}else if(on&&!run){run=true;requestAnimationFrame(tick);}};
+  var tick=function(t){cur+=(tgt-cur)*.14;if(Math.abs(tgt-cur)<.002)cur=tgt;sb.draw(cur,t);if(on)requestAnimationFrame(tick);else run=false;};
+  if(IO)new IntersectionObserver(function(e){on=e[0].isIntersecting;story();}).observe(sc);else on=true;sb.draw(0,0);
 }
-
-// ── FOOTER ───────────────────────────────────────────────────────────────────
-function buildFooter() {
-  const yr = new Date().getFullYear();
-  return `
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer-top">
-      <div>
-        <img src="img/nvd_pmc_logo_r1.png" alt="NVD PMC Logo" class="f-logo" style="height: 52px; width: auto; object-fit: contain;"/>
-        <span class="f-tag" style="margin-top: 0.5rem;">Project Management &amp; Consultants</span>
-        <p class="f-desc">International project management consultancy headquartered in Amravati, Maharashtra — delivering precision, control and certainty on projects across India, UAE and Saudi Arabia.</p>
-        <div class="f-socials">
-          ${soc(PMC.whatsapp, 'WhatsApp', SI.wa)}
-          ${soc(PMC.linkedin, 'LinkedIn', SI.li)}
-          ${soc(PMC.youtube, 'YouTube', SI.yt)}
-          ${soc(PMC.email, 'Email', SI.mail)}
-        </div>
-      </div>
-      <div class="footer-col">
-        <div class="f-col-h">Services</div>
-        <ul>
-          <li><a href="services.html">Project Management</a></li>
-          <li><a href="services.html#planning">Planning &amp; Scheduling</a></li>
-          <li><a href="services.html#cost">Cost Control</a></li>
-          <li><a href="services.html#feasibility">Feasibility Studies</a></li>
-          <li><a href="services.html#value">Value Engineering</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <div class="f-col-h">Company</div>
-        <ul>
-          <li><a href="about.html">About NVD PMC</a></li>
-          <li><a href="projects.html">International Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="${PMC.nvdGroup}" target="_blank" rel="noopener">NVD Group ↗</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <div class="f-col-h">Contact</div>
-        <address>
-          186, AMC 50/91, Frezarpura<br/>
-          Amravati, Maharashtra — 444602<br/>
-          India<br/><br/>
-          <a href="${PMC.email}">freelance.nvd@gmail.com</a><br/>
-          <a href="${PMC.tel}">${PMC.phone}</a>
-        </address>
-      </div>
-    </div>
-    <div class="f-bottom">
-      <p>© ${yr} NVD Project Management &amp; Consultants. A division of NVD Group.</p>
-      <a href="${PMC.nvdGroup}" class="f-back-link">← Back to NVD Group</a>
-    </div>
-  </div>
-</footer>
-<a href="contact.html" class="consult-fab">
-  <div class="fab-dot"></div>
-  <span>Book Free Consultation</span>
-</a>`;
-}
-
-// ── INIT ─────────────────────────────────────────────────────────────────────
-function initPage(active) {
-  document.body.insertAdjacentHTML('afterbegin', buildNav(active));
-  document.body.insertAdjacentHTML('beforeend', buildFooter());
-
-  // Nav scroll
-  const nav = document.getElementById('pmcNav');
-  const onScroll = () => nav.classList.toggle('solid', scrollY > 60);
-  addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-
-  // Mobile toggle
-  const tog = document.getElementById('navToggle');
-  const mob = document.getElementById('mobileNav');
-  tog.addEventListener('click', () => {
-    const o = mob.classList.toggle('open');
-    tog.classList.toggle('open', o);
-    document.body.style.overflow = o ? 'hidden' : '';
-  });
-  mob.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-    mob.classList.remove('open'); tog.classList.remove('open');
-    document.body.style.overflow = '';
-  }));
-
-  // Scroll reveal
-  const obs = new IntersectionObserver(en => {
-    en.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); obs.unobserve(e.target); } });
-  }, { threshold: 0.07, rootMargin: '0px 0px -40px 0px' });
-  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-
-  // Counters
-  document.querySelectorAll('[data-count]').forEach(el => {
-    const co = new IntersectionObserver(en => {
-      en.forEach(e => {
-        if (!e.isIntersecting) return;
-        const t = +el.dataset.count, s = el.dataset.suffix || '', d = 2000, s0 = performance.now();
-        const tick = n => {
-          const p = Math.min((n - s0) / d, 1);
-          el.textContent = Math.round((1 - Math.pow(1 - p, 3)) * t) + s;
-          if (p < 1) requestAnimationFrame(tick);
-        };
-        requestAnimationFrame(tick);
-        co.unobserve(el);
-      });
-    }, { threshold: 0.5 });
-    co.observe(el);
-  });
-
-  // Spotlight cards
-  document.querySelectorAll('.spotlight').forEach(card => {
-    card.addEventListener('mousemove', e => {
-      const r = card.getBoundingClientRect();
-      card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-      card.style.setProperty('--my', (e.clientY - r.top) + 'px');
-    });
-  });
-}
+var rz;addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(function(){if(hb){hb.size();hb.draw(hb.p,0);}if(sb){sb.size();sb.draw(sb.p,0);}scr();},120);});
+addEventListener('scroll',scr,{passive:true});
+/* services */
+var tb=$$('.svc-list button'),pn=$$('.pan');function svc(i){tb.forEach(function(t,k){t.classList.toggle('on',k===i);t.setAttribute('aria-pressed',k===i);pn[k].classList.toggle('on',k===i);});}
+tb.forEach(function(t,i){t.addEventListener('click',function(){svc(i);if(innerWidth<=900)$('.svc-pan').scrollIntoView({block:'start',behavior:still?'auto':'smooth'});});t.addEventListener('mouseenter',function(){if(matchMedia('(hover:hover)').matches)svc(i);});});if(tb.length)svc(0);
+/* portfolio */
+var pb=$$('.plist button'),pc=$$('.pcard');pb.forEach(function(b,i){b.addEventListener('click',function(){pb.forEach(function(x,k){x.classList.toggle('on',k===i);x.setAttribute('aria-pressed',k===i);pc[k].classList.toggle('on',k===i);});if(innerWidth<=900)pc[i].scrollIntoView({block:'nearest',behavior:still?'auto':'smooth'});});});
+/* the cost of not knowing: 24-month plan, work slows to 83% of the planned rate from month 6 until someone acts */
+$$('[data-slip]').forEach(function(root){
+  var R=$('input[type=range]',root),svg=$('svg',root),M=24,S=6,k=.83,now=still?14:0,W=760,H=360,L=46,B=34,mx=30,X=function(m){return L+(W-L-14)*m/mx;},Y=function(v){return 16+(H-B-16)*(1-v);};
+  var plan=function(m){var t=Math.max(0,Math.min(1,m/M));t=Math.pow(t,.88);return t*t*(3-2*t);};
+  var path=function(f,a,b){var s='',m;for(m=a;m<b;m+=.25)s+=(s?'L':'M')+X(m).toFixed(1)+' '+Y(f(m)).toFixed(1);return s+(s?'L':'M')+X(b).toFixed(1)+' '+Y(f(b)).toFixed(1);};
+  function go(){var sm=svg.parentNode.clientWidth<520;W=sm?400:760;H=sm?290:360;L=sm?40:46;svg.setAttribute('viewBox','0 0 '+W+' '+H);var A=R?+R.value:now,lost=Math.max(0,A-S)*(1-k),fin=M+lost,eff=function(m){return m<=S||A<=S?m:m<=A?S+(m-S)*k:Math.min(M,S+(A-S)*k+(m-A));},act=function(m){return plan(eff(m));},g='',i,v;
+    if(R)range(R);for(i=0;i<=4;i++)g+='<line x1="'+L+'" x2="'+(W-14)+'" y1="'+Y(i/4)+'" y2="'+Y(i/4)+'" stroke="#DCE3EC"/><text x="'+(L-8)+'" y="'+(Y(i/4)+4)+'" text-anchor="end">'+i*25+'%</text>';
+    [0,6,12,18,24,30].forEach(function(m){g+='<text x="'+X(m)+'" y="'+(H-10)+'" text-anchor="middle">'+(m?m:sm?'0':'Month 0')+'</text>';});
+    var area=path(plan,0,A)+path(function(m){return act(A-m);},0,A).replace(/M/,'L').replace(/([\d.]+) ([\d.]+)/g,function(_,a,b){return (X(A)-(+a-L)).toFixed(1)+' '+b;})+'Z';
+    g+='<path d="'+area+'" fill="rgba(24,147,248,.16)"/><path d="'+path(plan,0,M)+'" fill="none" stroke="#76B9F0" stroke-width="3"/><path d="'+path(act,0,A)+'" fill="none" stroke="#004AAD" stroke-width="3.5"/><path d="'+path(act,A,fin)+'" fill="none" stroke="#004AAD" stroke-width="3" stroke-dasharray="7 6"/>';
+    g+='<line x1="'+X(A)+'" x2="'+X(A)+'" y1="16" y2="'+(H-B)+'" stroke="#22303F" stroke-dasharray="3 4"/><circle cx="'+X(A)+'" cy="'+Y(act(A))+'" r="7" fill="#004AAD" stroke="#fff" stroke-width="3"/><circle cx="'+X(fin)+'" cy="'+Y(1)+'" r="6" fill="#004AAD"/><circle cx="'+X(M)+'" cy="'+Y(1)+'" r="6" fill="#76B9F0"/>';
+    g+='<text x="'+(X(A)+(A>19?-12:12))+'" y="'+(H-B-14)+'" text-anchor="'+(A>19?'end':'start')+'" style="fill:#18232F;font-weight:600">'+(A<=S?'On plan':'Slippage acted on')+'</text>';svg.innerHTML=g;
+    var wk=Math.round(lost*52/12),spi=A<=S?1:act(A)/plan(A);$('[data-a]',root).textContent='Month '+Math.floor(A+1e-6);var ss=$('[data-s]',root);if(ss){v=A<=S?'Work is on plan':'If someone acts now';if(ss.textContent!==v)ss.textContent=v;}$('[data-d]',root).textContent=wk<1?'None':wk+(wk===1?' week':' weeks');$('[data-i]',root).textContent=spi.toFixed(2);
+    var c=$('[data-c]',root),o=$('[data-o]',root);if(c){v=parseFloat(c.value);o.textContent=v>0?(v*lost).toLocaleString('en-IN',{maximumFractionDigits:1}):'–';}}
+  if(R)R.addEventListener('input',go);addEventListener('resize',go);var c=$('[data-c]',root);if(c)c.addEventListener('input',go);go();
+  /* month 0 to month 22, hold, repeat */
+  if(!R&&!still){var on=!IO,run=true,ck=0,lt=0,TT=13000,HD=2600;var tk=function(t){if(!on)return;if(t-lt>30){var dt=Math.min(60,t-lt);lt=t;if(run){ck=(ck+dt)%(TT+HD);now=Math.min(22,22*ck/TT);go();}}requestAnimationFrame(tk);};if(IO)new IntersectionObserver(function(e){var w=on;on=e[0].isIntersecting;if(on&&!w)requestAnimationFrame(tk);}).observe(root);else requestAnimationFrame(tk);
+    $('[data-pause=slip]',root).addEventListener('click',function(){run=!run;this.classList.toggle('off',!run);this.setAttribute('aria-label',run?'Pause animation':'Play animation');});}
+});
+/* enquiry form */
+var f=$('#enquiry');if(f)f.addEventListener('submit',function(e){e.preventDefault();var o=$('.msg',f),b=$('button',f),bad='We could not send your enquiry. Please email naved@nvdpmc.com or call +91 97302 66903.';
+  if(!f.name.value.trim()){o.textContent='Please enter your name.';f.name.focus();return;}if(!f.email.value.trim()||!f.email.checkValidity()){o.textContent='Please enter a valid email address.';f.email.focus();return;}
+  b.disabled=true;o.textContent='Sending your enquiry…';fetch('/',{method:'POST',body:new URLSearchParams(new FormData(f)).toString(),headers:{'Content-Type':'application/x-www-form-urlencoded'}}).then(function(r){if(r.ok){f.reset();o.textContent='Thank you. Your enquiry has been sent and a director will reply to you.';}else o.textContent=bad;}).catch(function(){o.textContent=bad;}).then(function(){b.disabled=false;});});
+/* reveal */
+if(!still&&IO){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){io.unobserve(x.target);x.target.classList.add(x.target.classList.contains('plist')?'seen':'in');}});},{threshold:.08,rootMargin:'0px 0px -30px 0px'});$$('.rv,.plist').forEach(function(n){io.observe(n);});}else $$('.rv,.plist').forEach(function(n){n.classList.add('in','seen');});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(scr);scr();
+})();
